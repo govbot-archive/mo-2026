@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 951",
+  "title": "SB 951 - This act establishes the \"Equal Protection Act\".  Under this act, the intent of the General Assembly is to acknowledge the sanctity of innocent human life, which should be protected from the beginning of biological development to natural death.\r\n\r\n\tThis act also provides that any person accused of committing any criminal offense against a person under the laws of this state where the victim is an unborn child shall be prosecuted in a venue as provided in the act.  The affirmative defense of duress for the offense of murder shall be available where the victim is an unborn child and the defendant is the child's mother.  This act also provides it shall be a justifiable defense if a medical procedure is performed by a licensed physician on a pregnant female to avert the death of the female which the results in the accidental or unintentional death of the unborn child and all reasonable alternatives to save the life of the unborn child were unavailable or were unsuccessful.\r\n\r\n\tFinally, this act adds the definition of person in the criminal code to include a human being, including an unborn child at every stage of development from the moment of fertilization until birth.\r\n\r\n\tThis act contains a referendum clause.\r\n\r\n\tThis act is identical to SB 619 (2025), and to provisions in SB 775 (2024) and SB 356 (2023), and is substantially similar to HB 1682 (2026), HB 1417 (2026), and HB 1072 (2025).\r\nTRISTAN BENSON, JR.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 951 - This act establishes the \"Equal Protection Act\".  Under this act, the intent of the General Assembly is to acknowledge the sanctity of innocent human life, which should be protected from the beginning of biological development to natural death.\r\n\r\n\tThis act also provides that any person accused of committing any criminal offense against a person under the laws of this state where the victim is an unborn child shall be prosecuted in a venue as provided in the act.  The affirmative defense of duress for the offense of murder shall be available where the victim is an unborn child and the defendant is the child's mother.  This act also provides it shall be a justifiable defense if a medical procedure is performed by a licensed physician on a pregnant female to avert the death of the female which the results in the accidental or unintentional death of the unborn child and all reasonable alternatives to save the life of the unborn child were unavailable or were unsuccessful.\r\n\r\n\tFinally, this act adds the definition of person in the criminal code to include a human being, including an unborn child at every stage of development from the moment of fertilization until birth.\r\n\r\n\tThis act contains a referendum clause.\r\n\r\n\tThis act is identical to SB 619 (2025), and to provisions in SB 775 (2024) and SB 356 (2023), and is substantially similar to HB 1682 (2026), HB 1417 (2026), and HB 1072 (2025).\r\nTRISTAN BENSON, JR."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the protection of unborn children"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb951"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Emerging Issues and Professional Registration",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Moon, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Moon, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5132S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB951.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=382",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5132S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T20:31:03.930115Z"
+  }
+}

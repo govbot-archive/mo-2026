@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 902",
+  "title": "SB 902 - This act provides that an enrollee's health benefit plan shall not deny coverage of a nonopioid prescription drug in favor of an opioid drug, require the enrollee to try an opioid drug before covering the nonopioid prescription drug, or require a higher level of cost-sharing for a nonopioid prescription drug than for an opioid drug.\r\n\r\n\tThis act shall apply to health benefit plans delivered, issued for delivery, continued, or renewed in this state on or after January 1, 2027.\r\n\r\n\tThis act is identical to HB 1680 (2026), HB 1966 (2026), and similar to SCS/SB 841 (2026), the truly agreed to and finally passed HCS/SB 1019 (2026), SB 1449 (2026), SB 158 (2025), the truly agreed to and finally passed HCS/HB 2372 (2026), HCS/HBs 2642, 2296, 1966 & 1680 (2026), SB 158 (2025), HB 804 (2025), and provisions in HCS/SS/SB 7 (2025).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 902 - This act provides that an enrollee's health benefit plan shall not deny coverage of a nonopioid prescription drug in favor of an opioid drug, require the enrollee to try an opioid drug before covering the nonopioid prescription drug, or require a higher level of cost-sharing for a nonopioid prescription drug than for an opioid drug.\r\n\r\n\tThis act shall apply to health benefit plans delivered, issued for delivery, continued, or renewed in this state on or after January 1, 2027.\r\n\r\n\tThis act is identical to HB 1680 (2026), HB 1966 (2026), and similar to SCS/SB 841 (2026), the truly agreed to and finally passed HCS/SB 1019 (2026), SB 1449 (2026), SB 158 (2025), the truly agreed to and finally passed HCS/HB 2372 (2026), HCS/HBs 2642, 2296, 1966 & 1680 (2026), SB 158 (2025), HB 804 (2025), and provisions in HCS/SS/SB 7 (2025).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Enacts provisions relating to insurance coverage of alternatives to opioid drugs"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb902"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Insurance and Banking Committee",
+      "date": "2026-02-24T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Insurance and Banking Committee",
+      "date": "2026-02-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Insurance and Banking Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Henderson, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Henderson, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4240S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB902.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=310",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4240S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:05Z",
+    "text_extraction_latest_update": "2026-07-21T22:39:15.674158Z"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 839",
+  "title": "SB 839 - Under current law, elections for school board members are held on either the general municipal election day or such day as is specified in the county charter, with terms of office ranging from three years to six years, depending on the district.  This act requires all such elections to be held at the November general election and makes all such terms four years.  Additionally, a candidate for school board member shall state his or her party affiliation and certain other information on the declaration of candidacy.\t\r\n\r\n\tThis act has a delayed effective date of January 1, 2028.\r\n\r\n\tThis act is similar to HB 1722 (2026), SB 485 (2025), HB 539 (2025), HB 2536 (2024), SB 234 (2023), and to provisions in SB 1002 (2026), SB 1185 (2026), SB 740 (2022), HCS/HB 2306 (2022), HB 361 (2019), and in HCS/HB 1424 (2018).\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 839 - Under current law, elections for school board members are held on either the general municipal election day or such day as is specified in the county charter, with terms of office ranging from three years to six years, depending on the district.  This act requires all such elections to be held at the November general election and makes all such terms four years.  Additionally, a candidate for school board member shall state his or her party affiliation and certain other information on the declaration of candidacy.\t\r\n\r\n\tThis act has a delayed effective date of January 1, 2028.\r\n\r\n\tThis act is similar to HB 1722 (2026), SB 485 (2025), HB 539 (2025), HB 2536 (2024), SB 234 (2023), and to provisions in SB 1002 (2026), SB 1185 (2026), SB 740 (2022), HCS/HB 2306 (2022), HB 361 (2019), and in HCS/HB 1424 (2018).\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Moves school board elections to the November general election"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb839"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cierpiot, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Cierpiot, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3843S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB839.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=73",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3843S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T21:27:15.479648Z"
+  }
+}

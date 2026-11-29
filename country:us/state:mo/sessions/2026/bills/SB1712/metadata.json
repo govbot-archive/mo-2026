@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1712",
+  "title": "SB 1712 - The act provides that any public hearing held by the Public Service Commission for the receipt of evidentiary testimony from members of the public for purposes of a general rate proceeding shall be subject to certain requirements described in the act.\r\n\r\n\tAll ratemaking determinations by the Commission shall be just and reasonable, as defined in the act, and shall be based on  a finding that any utility rate change will not be unduly burdensome to the current affordability of utility services to customers.\r\nJULIA SHEVELEVA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1712 - The act provides that any public hearing held by the Public Service Commission for the receipt of evidentiary testimony from members of the public for purposes of a general rate proceeding shall be subject to certain requirements described in the act.\r\n\r\n\tAll ratemaking determinations by the Commission shall be just and reasonable, as defined in the act, and shall be based on  a finding that any utility rate change will not be unduly burdensome to the current affordability of utility services to customers.\r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates provisions relating to the regulation of public utilities"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1712"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Commerce, Consumer Protection, Energy & the Environment Committee",
+      "date": "2026-05-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McCreery, Tracy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            McCreery, Tracy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "7274S.03I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1712.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6114497",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "7274S.03I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T23:06:42.255752Z"
+  }
+}

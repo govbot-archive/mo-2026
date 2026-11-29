@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1007",
+  "title": "SB 1007 - This act provides that children under two years old shall be secured in a rear-facing child passenger restraint system when transported in a motor vehicle.\r\n\r\n\tThis act is identical to HB 2199 (2020) and HB 848 (2019), and to provisions in HCS/SB 686 (2020), HCS/SB 782 (2020), HCS/SS#2/SCS/SB 523 (2020), SS/SB 600 (2020), and HCS/SB 774 (2020), and is similar to HB 1274 (2020), HB 621 (2019), SB 1076 (2018), and HB 2304 (2018).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1007 - This act provides that children under two years old shall be secured in a rear-facing child passenger restraint system when transported in a motor vehicle.\r\n\r\n\tThis act is identical to HB 2199 (2020) and HB 848 (2019), and to provisions in HCS/SB 686 (2020), HCS/SB 782 (2020), HCS/SS#2/SCS/SB 523 (2020), SS/SB 600 (2020), and HCS/SB 774 (2020), and is similar to HB 1274 (2020), HB 621 (2019), SB 1076 (2018), and HB 2304 (2018).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to child passenger restraint systems"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1007"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Transportation, Infrastructure and Public Safety Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Burger, Jamie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Burger, Jamie\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5446S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1007.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=120",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5446S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T19:10:31.870983Z"
+  }
+}

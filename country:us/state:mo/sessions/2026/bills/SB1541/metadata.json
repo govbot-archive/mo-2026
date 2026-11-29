@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1541",
+  "title": "SB 1541 - Under this act, any licensed psychologist, behavior analyst, professional counselor, social worker, or marital and family therapist may have his or her application for licensure or renewal denied, or may have a complaint filed with the Administrative Hearing Commission, if such person engages in conversion therapy with a minor. The term \"conversion therapy\" shall mean any practice or treatment intended to change an individual's sexual orientation or gender identity.\r\n\r\n\tThis act is identical to SB 285 (2025), SB 1209 (2024), SB 135 (2024), HB 2766 (2022) and HB 1269 (2021), is substantially similar to HB 796 (2025), HB 1091 (2025), HB 2263 (2024), HB 2296 (2024), HB 2530 (2024), SB 285 (2023), SB 915 (2022), SB 207 (2021), SB 658 (2020), HB 2283 (2020), HB 516 (2019), and HB 2141 (2018).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1541 - Under this act, any licensed psychologist, behavior analyst, professional counselor, social worker, or marital and family therapist may have his or her application for licensure or renewal denied, or may have a complaint filed with the Administrative Hearing Commission, if such person engages in conversion therapy with a minor. The term \"conversion therapy\" shall mean any practice or treatment intended to change an individual's sexual orientation or gender identity.\r\n\r\n\tThis act is identical to SB 285 (2025), SB 1209 (2024), SB 135 (2024), HB 2766 (2022) and HB 1269 (2021), is substantially similar to HB 796 (2025), HB 1091 (2025), HB 2263 (2024), HB 2296 (2024), HB 2530 (2024), SB 285 (2023), SB 915 (2022), SB 207 (2021), SB 658 (2020), HB 2283 (2020), HB 516 (2019), and HB 2141 (2018).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Prohibits certain mental health professionals from engaging in conversion therapy for minors"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1541"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McCreery, Tracy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            McCreery, Tracy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4843S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1541.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=627691",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4843S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T18:34:29.202441Z"
+  }
+}

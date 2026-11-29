@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1597",
+  "title": "SB 1597 - Currently, a person who has retired from employment with a political subdivision covered by the Local Government Employees Retirement System (\"LAGERS\") will have his or her monthly benefit suspended if the person reemploys with the employer who he or she is receiving the benefit from. Upon a year of reemployment, the person would be vested and eligible for an additional monthly benefit upon a second retirement. This act instead provides that a person may retire and be reemployed without losing his or her retirement benefit if the political subdivision is a city with less than 25,000 inhabitants. The employee shall not contribute nor earn additional membership service for the period of reemployment. However, the employer shall contribute to the retirement system for such employee. Additionally, the employer shall compensate the person in accordance with the salary schedule for such political subdivision or at a salary in accordance with the qualifications of such position and approved by the Board of LAGERS. However, the salary of such retiree may be reduced by an amount equal to the percentage of the member contribution rate.\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1597 - Currently, a person who has retired from employment with a political subdivision covered by the Local Government Employees Retirement System (\"LAGERS\") will have his or her monthly benefit suspended if the person reemploys with the employer who he or she is receiving the benefit from. Upon a year of reemployment, the person would be vested and eligible for an additional monthly benefit upon a second retirement. This act instead provides that a person may retire and be reemployed without losing his or her retirement benefit if the political subdivision is a city with less than 25,000 inhabitants. The employee shall not contribute nor earn additional membership service for the period of reemployment. However, the employer shall contribute to the retirement system for such employee. Additionally, the employer shall compensate the person in accordance with the salary schedule for such political subdivision or at a salary in accordance with the qualifications of such position and approved by the Board of LAGERS. However, the salary of such retiree may be reduced by an amount equal to the percentage of the member contribution rate.\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to working after retirement for certain local governments"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1597"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-28T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Carter, Jill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Carter, Jill\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6663S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1597.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=2581463",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6663S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T18:54:55.219093Z"
+  }
+}

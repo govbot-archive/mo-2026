@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1306",
+  "title": "SB 1306 - This act requires the Department of Health and Senior Services to establish a health advocate program for eligible pregnant patients who request a health advocate for the duration of their pregnancy in order to navigate the health care system and communicate with the health care professionals providing health care to the patient.  The health advocate shall assess the needs of the patient, prepare a birthing plan, be present in the birthing room or on call during the birthing process, advocate for the patient, and document any conflict between the patient, health care professionals, and the patient's family members.  The Department shall raise awareness about the program as described in the act.  Finally, this act creates the \"Health Advocate Program Fund\".\r\n\r\n\tThis act is identical to SB 376 (2025) and substantially similar to SB 1240 (2024), SB 715 (2023), and HB 1234 (2023).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1306 - This act requires the Department of Health and Senior Services to establish a health advocate program for eligible pregnant patients who request a health advocate for the duration of their pregnancy in order to navigate the health care system and communicate with the health care professionals providing health care to the patient.  The health advocate shall assess the needs of the patient, prepare a birthing plan, be present in the birthing room or on call during the birthing process, advocate for the patient, and document any conflict between the patient, health care professionals, and the patient's family members.  The Department shall raise awareness about the program as described in the act.  Finally, this act creates the \"Health Advocate Program Fund\".\r\n\r\n\tThis act is identical to SB 376 (2025) and substantially similar to SB 1240 (2024), SB 715 (2023), and HB 1234 (2023).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates a health advocate program in the Department of Health and Senior Services"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1306"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Washington, Barbara",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Washington, Barbara\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4287S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1306.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=654",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4287S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T21:14:00.153341Z"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1251",
+  "title": "SB 1251 - Currently, counties that have adopted an alternative form of county highway commission may only abolish it by a vote of the people. This act specifies that it may also be abolished by a vote of the county's governing body. If the alternative form of county highway commission is abolished, the act provides that the county shall adopt either the standard form of county highway commission, or a system of road districts and overseers as provided by law.\r\n\r\n\tThis act is identical to HB 1686 (2026), SB 677 (2025), HB 1161 (2025), and provisions in HCS/SB 1363 (2024), CCS/HCS/SS/SB 222 (2023), HB 1193 (2023), HCS/SS/SCS/SB 724 (2022), HB 1545 (2022), and HCS/HB 2220 (2022).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1251 - Currently, counties that have adopted an alternative form of county highway commission may only abolish it by a vote of the people. This act specifies that it may also be abolished by a vote of the county's governing body. If the alternative form of county highway commission is abolished, the act provides that the county shall adopt either the standard form of county highway commission, or a system of road districts and overseers as provided by law.\r\n\r\n\tThis act is identical to HB 1686 (2026), SB 677 (2025), HB 1161 (2025), and provisions in HCS/SB 1363 (2024), CCS/HCS/SS/SB 222 (2023), HB 1193 (2023), HCS/SS/SCS/SB 724 (2022), HB 1545 (2022), and HCS/HB 2220 (2022).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to alternative county highway commissions"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1251"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hudson, Brad",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Hudson, Brad\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4292S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1251.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=300",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4292S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T20:02:09.923829Z"
+  }
+}

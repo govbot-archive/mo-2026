@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1304",
+  "title": "SB 1304 - This act provides that a person commits the offense of making a malicious false report of animal abuse if the person purposely makes a report that is known to be false with the purpose of and causing a disruption, harassment, monetary loss, or disturbance of the peace of the owner of the animal. This offense is a class C misdemeanor. There shall be an absolute defense for a prosecution of the offense if the reporting party reported an incident of animal abuse out of a good faith, reasonable belief that an animal was being abused.\r\n\r\n\tAdditionally, this act modifies the offense of animal abuse to provide that it shall be a class E felony if the suffering of an animal is the result of starvation or dehydration, in addition to torture or mutilation, and which has been knowingly, instead of consciously, inflicted while the animal was alive.\r\n\r\n\tThis act is substantially similar to HB 2904 (2026), SB 541 (2025) and HCS/HB 910 (2025), to a provision in HB 2436 (2026), and contains a provision similar to SB 1352 (2026).\r\nTRISTAN BENSON, JR.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1304 - This act provides that a person commits the offense of making a malicious false report of animal abuse if the person purposely makes a report that is known to be false with the purpose of and causing a disruption, harassment, monetary loss, or disturbance of the peace of the owner of the animal. This offense is a class C misdemeanor. There shall be an absolute defense for a prosecution of the offense if the reporting party reported an incident of animal abuse out of a good faith, reasonable belief that an animal was being abused.\r\n\r\n\tAdditionally, this act modifies the offense of animal abuse to provide that it shall be a class E felony if the suffering of an animal is the result of starvation or dehydration, in addition to torture or mutilation, and which has been knowingly, instead of consciously, inflicted while the animal was alive.\r\n\r\n\tThis act is substantially similar to HB 2904 (2026), SB 541 (2025) and HCS/HB 910 (2025), to a provision in HB 2436 (2026), and contains a provision similar to SB 1352 (2026).\r\nTRISTAN BENSON, JR."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates the offense of making a malicious false report of animal abuse and modifies the offense of animal abuse"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1304"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Emerging Issues and Professional Registration Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Moon, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Moon, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5723S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1304.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=410",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5723S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T22:05:10.196922Z"
+  }
+}

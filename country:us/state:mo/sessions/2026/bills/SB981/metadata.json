@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 981",
+  "title": "SB 981 - This act modifies the requirements for filing a claim for compensation under the Crime Victims' Compensation Fund. Currently, the claim shall be filed no later than two years after the occurrence or the discovery of the crime eligible for compensation. This act provide that a claim shall be filed no later than two years after the later of:\r\n\t(1)\tThe occurrence of the crime;\r\n\t(2)\tThe discovery of the crime;\r\n\t(3)\tThe filing of criminal charges; or\r\n\t(4)\tThe conviction of the crime.\r\n\r\n\tThis act provides that certain sexual offenses may be filed at any time.\r\n\r\n\tCurrently, the amount of compensation excludes pain and suffering. This act provides that the compensation shall exclude pain and suffering for those claimants other than the victim of a crime.\r\n\r\n\tFurthermore, the surcharge for the Crime Victims' Compensation Fund shall be $10, instead of $7.50, in each court proceeding filed in all criminal cases and in juvenile court delinquency proceedings. Additionally, this act modifies payments upon a plea or finding of guilt for certain crimes as follows:\r\n\t(1)\tClass A or B felony: $100 from $68\r\n\t(2)\tClass C, D, or E felony: $80 from $46\r\n\t(3)\tMisdemeanors unless exempted: $40 from $10.\r\nTRISTAN BENSON, JR.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 981 - This act modifies the requirements for filing a claim for compensation under the Crime Victims' Compensation Fund. Currently, the claim shall be filed no later than two years after the occurrence or the discovery of the crime eligible for compensation. This act provide that a claim shall be filed no later than two years after the later of:\r\n\t(1)\tThe occurrence of the crime;\r\n\t(2)\tThe discovery of the crime;\r\n\t(3)\tThe filing of criminal charges; or\r\n\t(4)\tThe conviction of the crime.\r\n\r\n\tThis act provides that certain sexual offenses may be filed at any time.\r\n\r\n\tCurrently, the amount of compensation excludes pain and suffering. This act provides that the compensation shall exclude pain and suffering for those claimants other than the victim of a crime.\r\n\r\n\tFurthermore, the surcharge for the Crime Victims' Compensation Fund shall be $10, instead of $7.50, in each court proceeding filed in all criminal cases and in juvenile court delinquency proceedings. Additionally, this act modifies payments upon a plea or finding of guilt for certain crimes as follows:\r\n\t(1)\tClass A or B felony: $100 from $68\r\n\t(2)\tClass C, D, or E felony: $80 from $46\r\n\t(3)\tMisdemeanors unless exempted: $40 from $10.\r\nTRISTAN BENSON, JR."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the Crime Victims' Compensation Fund"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb981"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Coleman, Mary Elizabeth",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Coleman, Mary Elizabeth\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5671S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB981.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=625",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5671S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T22:05:55.476867Z"
+  }
+}

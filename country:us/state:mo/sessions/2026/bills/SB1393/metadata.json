@@ -1,0 +1,161 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1393",
+  "title": "SB 1393 - Currently, there are six circuit judges and nine associate circuit judges in the 11th Judicial District, located in St. Charles County. This act provides for an additional two circuit judges and one associate circuit judge. The new judges shall be elected in 2028 with terms beginning January 1, 2029. The new associate circuit judge position shall not be included in the automatic increases in the number of associate judge positions provided by the statutory formula based on population.\r\n\r\n\tThis act is identical to a provision in SCS/HB 1628 (2026) and is similar to a provision in HCS/SB 945 (2026), in HCS/SB 1067 (2026), HB 1890 (2026), in HCS/HBs 2968, 2427 & 3086 (2026), in HCS/SS/SB 221 (2025), in SCS/HCS/HB 1259 (2025), HB 1390 (2025), HB 1426 (2025), HB 370 (2023), and HB 538 (2023).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1393 - Currently, there are six circuit judges and nine associate circuit judges in the 11th Judicial District, located in St. Charles County. This act provides for an additional two circuit judges and one associate circuit judge. The new judges shall be elected in 2028 with terms beginning January 1, 2029. The new associate circuit judge position shall not be included in the automatic increases in the number of associate judge positions provided by the statutory formula based on population.\r\n\r\n\tThis act is identical to a provision in SCS/HB 1628 (2026) and is similar to a provision in HCS/SB 945 (2026), in HCS/SB 1067 (2026), HB 1890 (2026), in HCS/HBs 2968, 2427 & 3086 (2026), in HCS/SS/SB 221 (2025), in SCS/HCS/HB 1259 (2025), HB 1390 (2025), HB 1426 (2025), HB 370 (2023), and HB 538 (2023).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Increases the number of circuit and associate circuit judges in the 11th Judicial Circuit, consisting of St. Charles County"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1393"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Informal Calendar S Bills for Perfection",
+      "date": "2026-05-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Bill Placed on Informal Calendar",
+      "date": "2026-04-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Reported from S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-04-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Voted Do Pass S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-02-11T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schroer, Nick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schroer, Nick\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5766S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1393.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=558",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5766S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:05Z",
+    "text_extraction_latest_update": "2026-07-21T17:47:26.814869Z"
+  }
+}

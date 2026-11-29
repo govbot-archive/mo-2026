@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1525",
+  "title": "SB 1525 - This act authorizes the Department of Health and Senior Services to contract with a Missouri affiliate of a national public health association or public health institute, or a similar or successor entity, in order to assist in carrying out its duties to promote the health and well-being of Missouri residents.  Such contracts may include efforts to assist in the delivery of health services throughout the state and the administration of grant funds and related programs.  The Department and the designated affiliate shall provide a report to the General Assembly as specified in the act.\r\n\r\n\tThis act is identical to a provision in SS/SCS/SB 841 (2026) and  substantially similar to provisions in SB 1037 (2026), HCS/SB 94 (2025), and SB 549 (2025).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1525 - This act authorizes the Department of Health and Senior Services to contract with a Missouri affiliate of a national public health association or public health institute, or a similar or successor entity, in order to assist in carrying out its duties to promote the health and well-being of Missouri residents.  Such contracts may include efforts to assist in the delivery of health services throughout the state and the administration of grant funds and related programs.  The Department and the designated affiliate shall provide a report to the General Assembly as specified in the act.\r\n\r\n\tThis act is identical to a provision in SS/SCS/SB 841 (2026) and  substantially similar to provisions in SB 1037 (2026), HCS/SB 94 (2025), and SB 549 (2025).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to public health services"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1525"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Burger, Jamie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Burger, Jamie\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6235S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1525.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=214884",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6235S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T19:47:26.187873Z"
+  }
+}

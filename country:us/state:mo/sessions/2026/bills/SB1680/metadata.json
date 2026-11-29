@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1680",
+  "title": "SB 1680 - Currently, individuals who have pled guilty or nolo contendere or who have been found guilty of a federal or state felony offense involving possession or use of a controlled substance shall be exempt from the requirement under the Supplemental Nutrition Assistance Program (SNAP) to exclude from participation those persons who are drug traffickers, provided such individuals meet certain requirements, such as participation in a substance abuse treatment program.  This act adds to the list of exempt individuals those person who have pled guilty or nolo contendere or who have been found guilty of a federal or state felony offense involving the manufacture of a controlled substance.\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1680 - Currently, individuals who have pled guilty or nolo contendere or who have been found guilty of a federal or state felony offense involving possession or use of a controlled substance shall be exempt from the requirement under the Supplemental Nutrition Assistance Program (SNAP) to exclude from participation those persons who are drug traffickers, provided such individuals meet certain requirements, such as participation in a substance abuse treatment program.  This act adds to the list of exempt individuals those person who have pled guilty or nolo contendere or who have been found guilty of a federal or state felony offense involving the manufacture of a controlled substance.\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to eligibility for the Supplemental Nutrition Assistance Program (SNAP)"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1680"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-04-16T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-19T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McCreery, Tracy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            McCreery, Tracy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6568S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1680.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=5549670",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6568S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T19:30:33.989441Z"
+  }
+}

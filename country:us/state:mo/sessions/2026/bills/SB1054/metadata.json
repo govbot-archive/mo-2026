@@ -1,0 +1,129 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1054",
+  "title": "SB 1054 - This act modifies provisions relating to retirement.  \r\n\r\nTIER 2011 (Section 104.1091)\r\n\tCurrently, a vested former member or a former member who is not vested may request a refund of his or her contributions and interest from the Missouri State Employees' Retirement System (MOSERS) or the Missouri Department of Transportation and Highway Patrol Retirement System (MPERS). This act provides that for a former member who is not vested, the system shall refund such member's contributions and interest credited thereon if the total amount is $1,000 or less, or such other amount as may be permitted under federal law, provided that:\r\n\t(1)\tThe relevant system's procedures try to locate such member from time to time and after the application of such procedures such refund is returned to the system, the refund shall be considered abandoned property; and\r\n\t(2)\tProvisions regarding the payment of contributions from a system's fund following the reversion of accumulated contributions standing to a member's credit that are unclaimed by such member for a period of four years or more to the system's fund shall not apply to these refunds.\r\n\r\n\tThis provision is identical to SB 1557 (2026), a provision in HCS/SB 1572 (2026), and HB 2198 (2026).\r\n\r\nDEFERRED COMPENSATION (Section 105.915)\r\n\tThis act provides that the election to defer compensation by the employees of the state of Missouri shall be made at the beginning of the payroll period, rather than the month, for which the compensation is paid and contributions shall begin on the pay period beginning after such election.\r\n\r\n\tBeginning July 1, 2027, this act provides that the deferred compensation plan shall provide for automatic increases for certain employees participating or eligible to participate in the deferred compensation plan. The increase shall commence with the first payroll period following the employee's one year anniversary date of employment or re-employment with the state, whichever is later. The deferral amount shall increase annually by .5% until the amount reaches 10% of compensation or the limitation imposed under federal law, whichever is less. Employees who are automatically increased may elect to change the contribution rate in accordance with the terms of the plan. \r\n\r\n\tThis provision is identical to a provision in SB 1559 (2026).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1054 - This act modifies provisions relating to retirement.  \r\n\r\nTIER 2011 (Section 104.1091)\r\n\tCurrently, a vested former member or a former member who is not vested may request a refund of his or her contributions and interest from the Missouri State Employees' Retirement System (MOSERS) or the Missouri Department of Transportation and Highway Patrol Retirement System (MPERS). This act provides that for a former member who is not vested, the system shall refund such member's contributions and interest credited thereon if the total amount is $1,000 or less, or such other amount as may be permitted under federal law, provided that:\r\n\t(1)\tThe relevant system's procedures try to locate such member from time to time and after the application of such procedures such refund is returned to the system, the refund shall be considered abandoned property; and\r\n\t(2)\tProvisions regarding the payment of contributions from a system's fund following the reversion of accumulated contributions standing to a member's credit that are unclaimed by such member for a period of four years or more to the system's fund shall not apply to these refunds.\r\n\r\n\tThis provision is identical to SB 1557 (2026), a provision in HCS/SB 1572 (2026), and HB 2198 (2026).\r\n\r\nDEFERRED COMPENSATION (Section 105.915)\r\n\tThis act provides that the election to defer compensation by the employees of the state of Missouri shall be made at the beginning of the payroll period, rather than the month, for which the compensation is paid and contributions shall begin on the pay period beginning after such election.\r\n\r\n\tBeginning July 1, 2027, this act provides that the deferred compensation plan shall provide for automatic increases for certain employees participating or eligible to participate in the deferred compensation plan. The increase shall commence with the first payroll period following the employee's one year anniversary date of employment or re-employment with the state, whichever is later. The deferral amount shall increase annually by .5% until the amount reaches 10% of compensation or the limitation imposed under federal law, whichever is less. Employees who are automatically increased may elect to change the contribution rate in accordance with the terms of the plan. \r\n\r\n\tThis provision is identical to a provision in SB 1559 (2026).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to retirement, including Tier 2011 and deferred compensation"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1054"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Bill Combined w/SCS SBs 1557 & 1054",
+      "date": "2026-03-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Local Government, Elections and Pensions Committee",
+      "date": "2026-03-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Black, Rusty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Black, Rusty\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5602S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1054.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=377",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5602S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T19:00:49.749658Z"
+  }
+}

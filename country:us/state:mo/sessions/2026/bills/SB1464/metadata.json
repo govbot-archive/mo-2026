@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1464",
+  "title": "SB 1464 - Current law defines a multiple employer self-insured health plan as one that is either offered by a staff or employee leasing company or established or maintained for the purpose of offering or providing health, dental, or short-term disability benefits to employees of two or more employers. This act modifies such definition by providing that a multiple employer self-insured health plan also includes one that is established or maintained for the purpose of offering or providing health, dental, or short-term disability benefits to two or more self-employed individuals and their dependents. (Section 376.1000)\r\n\r\n\tCurrent law also requires a multiple employer self-insured health plan to establish a surplus account with one of three minimum balances, as described in the act. This act provides that such minimum shall either be $600,000, as provided in current law, or an amount equal to two times the authorized control level risk-based capital. (Section 376.1017)\r\n\r\n\tThis act is similar to a provision in the truly agreed to and finally passed SS/SCS/HCS/HB 2372 (2026), a provision in the truly agreed to and finally passed CCS/SS/HCS/HB 2596 (2026), and a provision in HCS/SB 1019 (2026).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1464 - Current law defines a multiple employer self-insured health plan as one that is either offered by a staff or employee leasing company or established or maintained for the purpose of offering or providing health, dental, or short-term disability benefits to employees of two or more employers. This act modifies such definition by providing that a multiple employer self-insured health plan also includes one that is established or maintained for the purpose of offering or providing health, dental, or short-term disability benefits to two or more self-employed individuals and their dependents. (Section 376.1000)\r\n\r\n\tCurrent law also requires a multiple employer self-insured health plan to establish a surplus account with one of three minimum balances, as described in the act. This act provides that such minimum shall either be $600,000, as provided in current law, or an amount equal to two times the authorized control level risk-based capital. (Section 376.1017)\r\n\r\n\tThis act is similar to a provision in the truly agreed to and finally passed SS/SCS/HCS/HB 2372 (2026), a provision in the truly agreed to and finally passed CCS/SS/HCS/HB 2596 (2026), and a provision in HCS/SB 1019 (2026).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to multiple employer self-insured health plans"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1464"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Insurance and Banking Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Crawford, Sandy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Crawford, Sandy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5952S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1464.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=36598",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5952S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T21:46:16.299756Z"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 987",
+  "title": "SB 987 - Current law provides that a taxpayer shall be awarded costs and reasonable attorney's fees for any appeal of an assessor's classification of real property that is found by the State Tax Commission or a court of competent jurisdiction to be an erroneous classification. This act provides that any such decision shall include the recovery of such costs.\r\n\r\n\tThe act provides that any taxpayer not receiving such costs and fees derived from any decision made on or after January 1, 2024, shall have a cause of action against the assessor to recover such costs and fees, as well as the costs and fees associated with initiating such cause of action. Such taxpayer shall also be entitled to recover damages in an amount equal to ten percent of the original assessed value of the property that was erroneously classified.\r\n\r\n\tThis act is identical to SCS/SB 759 (2025).\r\nJOSH NORBERG",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 987 - Current law provides that a taxpayer shall be awarded costs and reasonable attorney's fees for any appeal of an assessor's classification of real property that is found by the State Tax Commission or a court of competent jurisdiction to be an erroneous classification. This act provides that any such decision shall include the recovery of such costs.\r\n\r\n\tThe act provides that any taxpayer not receiving such costs and fees derived from any decision made on or after January 1, 2024, shall have a cause of action against the assessor to recover such costs and fees, as well as the costs and fees associated with initiating such cause of action. Such taxpayer shall also be entitled to recover damages in an amount equal to ten percent of the original assessed value of the property that was erroneously classified.\r\n\r\n\tThis act is identical to SCS/SB 759 (2025).\r\nJOSH NORBERG"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to erroneous property classifications"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb987"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Economic and Workforce Development Committee",
+      "date": "2026-01-21T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Economic and Workforce Development Committee",
+      "date": "2026-01-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Economic and Workforce Development Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brown (26), Ben",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Brown (26), Ben\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4601S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB987.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=256",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4601S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T17:45:19.249731Z"
+  }
+}

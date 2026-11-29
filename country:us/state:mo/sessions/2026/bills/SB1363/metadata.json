@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1363",
+  "title": "SB 1363 - This act provides that neither a franchisee nor a franchisee's employees shall be considered employees of a franchisor for any purpose unless the franchisor exercises direct and immediate control over the hiring, termination, discipline, and direction of the employees of a franchisee.\r\n\r\n\tThis act is identical to SB 320 (2025), HB 1068 (2025), SB 1268 (2024), HB 1968 (2024), SB 465 (2023), HB 1355 (2023), HB 1913 (2022), SB 94 (2021), SB 738 (2020), a provision in SCS/HB 1559 (2020), and SS/SB 38 (2019) and substantially similar to a a provision in SS/SCS/HB 1644 (2026), a provision in HB 931 (2021), the perfected SS/SB 666 (2018), and SCS/SB 201 (2017).\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1363 - This act provides that neither a franchisee nor a franchisee's employees shall be considered employees of a franchisor for any purpose unless the franchisor exercises direct and immediate control over the hiring, termination, discipline, and direction of the employees of a franchisee.\r\n\r\n\tThis act is identical to SB 320 (2025), HB 1068 (2025), SB 1268 (2024), HB 1968 (2024), SB 465 (2023), HB 1355 (2023), HB 1913 (2022), SB 94 (2021), SB 738 (2020), a provision in SCS/HB 1559 (2020), and SS/SB 38 (2019) and substantially similar to a a provision in SS/SCS/HB 1644 (2026), a provision in HB 931 (2021), the perfected SS/SB 666 (2018), and SCS/SB 201 (2017).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates new provision relating to joint employers"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1363"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schroer, Nick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schroer, Nick\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5374S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1363.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=349",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5374S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T18:01:35.547480Z"
+  }
+}

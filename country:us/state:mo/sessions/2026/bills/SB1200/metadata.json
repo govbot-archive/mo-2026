@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1200",
+  "title": "SB 1200 - Currently, a health care provider shall not knowingly prescribe or administer cross-sex hormones or puberty-blocking drugs for the purpose of a gender transition for children.  This provision of law does not apply to those children who were prescribed or administered such drugs prior to August 28, 2023.\r\n\r\n\tThis prohibition on the prescription of cross-sex hormones or puberty-blocking drugs to children shall expire on August 28, 2027.  This act removes that expiration date.  Additionally, the provision excluding those children already prescribed or administered the hormones or drugs prior to August 28, 2023, from the general prohibition on the prescription of cross-sex hormones or puberty-blocking drugs to children shall expire on March 1, 2027.\r\n\r\n\tThis act is substantially similar to HCS/HBs 2033, 1608, 1672, & 1854 (2026), SB 1264 (2026), SB 861 (2026), SB 75 (2025), HCS#2/SS#2/SCS/SB 10 (2025), SB 26 (2025), SB 249 (2025), SB 493 (2025), SB 1185 (2024), SB 726 (2024), and SB 776 (2024).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1200 - Currently, a health care provider shall not knowingly prescribe or administer cross-sex hormones or puberty-blocking drugs for the purpose of a gender transition for children.  This provision of law does not apply to those children who were prescribed or administered such drugs prior to August 28, 2023.\r\n\r\n\tThis prohibition on the prescription of cross-sex hormones or puberty-blocking drugs to children shall expire on August 28, 2027.  This act removes that expiration date.  Additionally, the provision excluding those children already prescribed or administered the hormones or drugs prior to August 28, 2023, from the general prohibition on the prescription of cross-sex hormones or puberty-blocking drugs to children shall expire on March 1, 2027.\r\n\r\n\tThis act is substantially similar to HCS/HBs 2033, 1608, 1672, & 1854 (2026), SB 1264 (2026), SB 861 (2026), SB 75 (2025), HCS#2/SS#2/SCS/SB 10 (2025), SB 26 (2025), SB 249 (2025), SB 493 (2025), SB 1185 (2024), SB 726 (2024), and SB 776 (2024).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Removes the expiration date on certain provisions relating to gender transition"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1200"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hudson, Brad",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Hudson, Brad\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4146S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1200.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=298",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4146S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T17:47:09.202397Z"
+  }
+}

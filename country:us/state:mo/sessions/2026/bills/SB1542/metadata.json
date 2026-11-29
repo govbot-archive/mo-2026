@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1542",
+  "title": "SB 1542 - This act provides that the definition of \"interested persons\" in regards to probate matters shall include any person or agency nominated to serve as a fiduciary in any application for letters, petition for appointment of a guardian or conservator, or petition for appointment of a trustee. \r\n\r\n\tAdditionally, this act provides that if a public administrator is nominated as a fiduciary or at any stage of the proceeding is being considered for nomination as a fiduciary, the public administrator shall receive a copy of the application or petition along with any accompanying documents and shall receive written notice indicating the date and time of the proceeding. The public administrator shall also have an opportunity to attend and be heard at such proceedings. \r\n\r\n\tAdditionally, this act provides that nominated fiduciaries shall receive notice of hearings on petitions to determine the application for letters testamentary or of administration of an estate of a decedent by interested persons. \r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1542 - This act provides that the definition of \"interested persons\" in regards to probate matters shall include any person or agency nominated to serve as a fiduciary in any application for letters, petition for appointment of a guardian or conservator, or petition for appointment of a trustee. \r\n\r\n\tAdditionally, this act provides that if a public administrator is nominated as a fiduciary or at any stage of the proceeding is being considered for nomination as a fiduciary, the public administrator shall receive a copy of the application or petition along with any accompanying documents and shall receive written notice indicating the date and time of the proceeding. The public administrator shall also have an opportunity to attend and be heard at such proceedings. \r\n\r\n\tAdditionally, this act provides that nominated fiduciaries shall receive notice of hearings on petitions to determine the application for letters testamentary or of administration of an estate of a decedent by interested persons. \r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to fiduciaries in probate matters"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1542"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Crawford, Sandy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Crawford, Sandy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6051S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1542.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=627692",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6051S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T19:58:25.062147Z"
+  }
+}

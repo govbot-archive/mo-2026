@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SJR 105",
+  "title": "SJR 105 - Currently, judges of the Supreme Court of Missouri and of the Court of Appeals, judges in certain circuit courts, and certain associate circuit judges are selected by gubernatorial appointment following nominations from nonpartisan commissions. This proposed constitutional amendment, if approved by the voters, would require the appointment by the Governor, with the advice and consent of the Senate, of all judges of the Supreme Court and of the Court of Appeals. Additionally, all circuit and associate circuit judges shall be elected by qualified voters of the circuit or county in which they are to serve.\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SJR 105 - Currently, judges of the Supreme Court of Missouri and of the Court of Appeals, judges in certain circuit courts, and certain associate circuit judges are selected by gubernatorial appointment following nominations from nonpartisan commissions. This proposed constitutional amendment, if approved by the voters, would require the appointment by the Governor, with the advice and consent of the Senate, of all judges of the Supreme Court and of the Court of Appeals. Additionally, all circuit and associate circuit judges shall be elected by qualified voters of the circuit or county in which they are to serve.\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Provides for the appointment of all appellate judges by the Governor with the advice and consent of the Senate and for the election of all circuit and associate circuit judges"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sjr105"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Fiscal Oversight Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brattin, Rick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Brattin, Rick\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5968S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SJR105.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6863",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5968S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T18:07:15.567461Z"
+  }
+}

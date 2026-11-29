@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1155",
+  "title": "SB 1155 - This act creates the \"Missouri Respond, Innovate, Succeed, and Empower (RISE) Act\".  Under this act, a public institution of higher education shall adopt a policy that specifies the types of documentation the institution shall accept to determine a student's eligibility for disability accommodations.  The act lists the types of documentation that shall be accepted, including documentation related to Individualized Education Programs (IEPs) and 504 plans developed under federal law, provided that any IEP or 504 plan documentation shall represent an ongoing need for disability accommodations that has not ended.  An institution may set simpler criteria than those specified in the act to determine whether a student qualifies as an individual with a disability.  The policy shall clearly outline the process for determining eligibility for disability accommodations.  This information shall be shared with students, parents, and faculty in accessible formats and made available on the institution's website.\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1155 - This act creates the \"Missouri Respond, Innovate, Succeed, and Empower (RISE) Act\".  Under this act, a public institution of higher education shall adopt a policy that specifies the types of documentation the institution shall accept to determine a student's eligibility for disability accommodations.  The act lists the types of documentation that shall be accepted, including documentation related to Individualized Education Programs (IEPs) and 504 plans developed under federal law, provided that any IEP or 504 plan documentation shall represent an ongoing need for disability accommodations that has not ended.  An institution may set simpler criteria than those specified in the act to determine whether a student qualifies as an individual with a disability.  The policy shall clearly outline the process for determining eligibility for disability accommodations.  This information shall be shared with students, parents, and faculty in accessible formats and made available on the institution's website.\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Establishes the \"Missouri Respond, Innovate, Succeed and Empower (RISE) Act\" relating to accommodations for students with disabilities at public institutions of higher education"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1155"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Education Committee",
+      "date": "2026-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nurrenbern, Maggie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Nurrenbern, Maggie\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3856S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1155.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=528",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3856S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T19:40:54.118946Z"
+  }
+}

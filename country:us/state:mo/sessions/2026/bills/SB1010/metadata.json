@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1010",
+  "title": "SB 1010 - Under this act, a child shall not be considered abused or neglected for the sole reason that the child's parent, guardian, or other person responsible for the child's care, custody, and control refuses to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex.  Additionally, the Children's Division shall not investigate or conduct a family assessment for the sole reason that the child's parent, guardian, or other person responsible for the child's care, custody, and control refuses to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex.\r\n\r\n\tFinally, the offense of endangering the welfare of a child in the first and second degrees shall not include a person's refusal to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex and shall not include if the person refuses to assist or give consent to a child's gender transition.\r\n\r\n\tThis act is identical to SB 704 (2025).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1010 - Under this act, a child shall not be considered abused or neglected for the sole reason that the child's parent, guardian, or other person responsible for the child's care, custody, and control refuses to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex.  Additionally, the Children's Division shall not investigate or conduct a family assessment for the sole reason that the child's parent, guardian, or other person responsible for the child's care, custody, and control refuses to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex.\r\n\r\n\tFinally, the offense of endangering the welfare of a child in the first and second degrees shall not include a person's refusal to affirm or otherwise recognize the child's sexual orientation or gender identity if that gender identity differs from the child's biological sex and shall not include if the person refuses to assist or give consent to a child's gender transition.\r\n\r\n\tThis act is identical to SB 704 (2025).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to child protection, including child abuse and endangering a child"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1010"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nicola, Joe",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Nicola, Joe\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5474S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1010.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=166",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5474S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T18:37:47.516728Z"
+  }
+}

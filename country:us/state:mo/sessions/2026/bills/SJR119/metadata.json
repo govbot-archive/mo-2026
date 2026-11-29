@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SJR 119",
+  "title": "SJR 119 - This Constitutional amendment, if approved by the voters, repeals provisions relating to the right to bear arms and provides that in accordance with the laws of the United States, any county, St. Louis City, or Kansas City, may enact ordinances regulating permits for the possession of a firearm and requiring background checks. Any such ordinance shall exempt any active duty or retired law enforcement officer, any full-time judge, or any person required to be armed as a condition of employment. Any penalty shall not exceed $1,000 or one year imprisonment.\r\n\r\n\tThis amendment is identical to SJR 119 (2026), SJR 49 (2025), SJR 36 (2025), HJR 144 (2024), and HJR 140 (2024).\r\nTRISTAN BENSON, JR.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SJR 119 - This Constitutional amendment, if approved by the voters, repeals provisions relating to the right to bear arms and provides that in accordance with the laws of the United States, any county, St. Louis City, or Kansas City, may enact ordinances regulating permits for the possession of a firearm and requiring background checks. Any such ordinance shall exempt any active duty or retired law enforcement officer, any full-time judge, or any person required to be armed as a condition of employment. Any penalty shall not exceed $1,000 or one year imprisonment.\r\n\r\n\tThis amendment is identical to SJR 119 (2026), SJR 49 (2025), SJR 36 (2025), HJR 144 (2024), and HJR 140 (2024).\r\nTRISTAN BENSON, JR."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the right to bear arms"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sjr119"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Transportation, Infrastructure and Public Safety Committee",
+      "date": "2026-05-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-19T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lewis, Patty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Lewis, Patty\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4572S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SJR119.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=5554451",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4572S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:00Z",
+    "text_extraction_latest_update": "2026-07-21T19:56:13.627901Z"
+  }
+}

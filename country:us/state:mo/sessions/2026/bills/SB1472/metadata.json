@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1472",
+  "title": "SB 1472 - This act authorizes the city of Osage Beach to establish an entertainment district in which licensed establishments may sell intoxicating liquor by the drink for consumption within the entertainment district during certain hours as provided in the act. Establishments shall apply for an entertainment district special license and shall pay an annual license fee of $300.\r\n\r\n\tA holder of an entertainment district special license shall be solely responsible for alcohol violations occurring at its establishment and in any common areas.\r\n\r\n\tThis act is substantially similar to provisions in the truly agreed to and finally passed HCS/HB 2057 (2026), SB 1734 (2026), SCS/HB 3000 (2026), SB 482 (2025), SB 1431 (2024), SCS/HCS/HB 643 (2025), SS#2/SCS/HB 199 (2025), HB 2068 (2024), and HB 2348 (2024).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1472 - This act authorizes the city of Osage Beach to establish an entertainment district in which licensed establishments may sell intoxicating liquor by the drink for consumption within the entertainment district during certain hours as provided in the act. Establishments shall apply for an entertainment district special license and shall pay an annual license fee of $300.\r\n\r\n\tA holder of an entertainment district special license shall be solely responsible for alcohol violations occurring at its establishment and in any common areas.\r\n\r\n\tThis act is substantially similar to provisions in the truly agreed to and finally passed HCS/HB 2057 (2026), SB 1734 (2026), SCS/HB 3000 (2026), SB 482 (2025), SB 1431 (2024), SCS/HCS/HB 643 (2025), SS#2/SCS/HB 199 (2025), HB 2068 (2024), and HB 2348 (2024).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Authorizes the city of Osage Beach to establish an entertainment district"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1472"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bernskoetter, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Bernskoetter, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6427S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1472.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=52368",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6427S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T18:45:09.365081Z"
+  }
+}

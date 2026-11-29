@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1462",
+  "title": "SB 1462 - This act provides that vehicle identification number and odometer inspections for titling purposes may be performed by an employee of a licensed new or used motor vehicle dealer if the vehicle is sold to a person who lives out of state and intends to register the vehicle out of state, or if the motor vehicle has less than 30,000 miles for the three-year period following the model year of manufacture.\r\n\r\n\tThe act also exempts these vehicles from safety and emissions inspections prior to sale if the vehicle is sold by a private seller or by a licensed motor vehicle dealer that has sold at least 200 motor vehicles in the previous calendar year.\r\n\r\n\tThe act further modifies the requirement to perform a safety inspection prior to sale to specify that a pre-sale inspection shall be performed no more than 60 days prior to sale, rather than \"immediately prior to sale\".\r\n\r\n\tThis act contains provisions similar to HB 3041 (2026), HB 2655 (2026), is similar to SB 645 (2025), HB 1018 (2025), and HCS/HB 2317 (2024).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1462 - This act provides that vehicle identification number and odometer inspections for titling purposes may be performed by an employee of a licensed new or used motor vehicle dealer if the vehicle is sold to a person who lives out of state and intends to register the vehicle out of state, or if the motor vehicle has less than 30,000 miles for the three-year period following the model year of manufacture.\r\n\r\n\tThe act also exempts these vehicles from safety and emissions inspections prior to sale if the vehicle is sold by a private seller or by a licensed motor vehicle dealer that has sold at least 200 motor vehicles in the previous calendar year.\r\n\r\n\tThe act further modifies the requirement to perform a safety inspection prior to sale to specify that a pre-sale inspection shall be performed no more than 60 days prior to sale, rather than \"immediately prior to sale\".\r\n\r\n\tThis act contains provisions similar to HB 3041 (2026), HB 2655 (2026), is similar to SB 645 (2025), HB 1018 (2025), and HCS/HB 2317 (2024).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to motor vehicle inspections"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1462"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Transportation, Infrastructure and Public Safety Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-22T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gregory (21), Kurtis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Gregory (21), Kurtis\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6208S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1462.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=33660",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6208S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T18:40:06.997012Z"
+  }
+}

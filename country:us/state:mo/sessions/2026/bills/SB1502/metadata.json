@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1502",
+  "title": "Establishes the Missouri Consent and Likeness Protection Act, which provides requirements for contracts for the use of an individual's identifiable attributes",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1502 - This act establishes the \"Missouri Consent and Likeness Protection Act\" which provides that no adhesion contract, disclaimer or waiver, or condition of entry shall be valid or enforceable if it:\r\n\t(1)\tWaives or limits an individual's right to bring a civil action for the unauthorized use of the individual's identity attributes; or\r\n\t(2)\tGrants the right to use an individual's identity attributes without allowing the individual to seek judicial relief.\r\n\r\n\t As it relates to the use of identity attributes, any provision that purports to release liability, require arbitration, waive jury trial, limit damages, or provide consent without reasonable and just compensation shall be void. Additionally, the rights and requirements of this act shall not be waived by contract. \r\n\r\n\tConsent for the commercial or promotional use of identity attributes shall be valid only if the consent is:\r\n\t(1)\tAffirmative, explicit, and written;\r\n\t(2)\tNegotiated by all parties in good faith;\r\n\t(3)\tSeparate and distinct from any general terms or conditions;\r\n\t(4)\tClearly describing the specific use of the identity attributes, that such use is limited in a duration not to exceed a period of twenty years, and the certain parties authorized to use the identity attributes; and\r\n\t(5)\tWhether reasonable and just compensation is provided; and\r\n\t(6)\tFreely revocable at any time.\r\n\r\n\tAdditionally, consent for the use of identity attributes shall not be implied by an individual's entry onto premises, presence in a public or quasi-public space, participation in an activity, purchase of a ticket, or failure to read or object to posted terms. Consent for the commercial or promotional use of identity attributes obtained through adhesion contracts or disclaimers or waivers shall be conclusively presumed invalid.\r\n\r\n\tFurthermore, this act shall apply to any entity doing business in Missouri and to any individual physically present in Missouri at the time of the alleged violation.\r\n\r\n\tAny individual whose identity attributes are used in violation of this act may bring a civil action for damages. The court may award a prevailing plaintiff any actual damages, statutory damages of not less than $10,000 per violation, the disgorgement of profits earned through the use of the identity attributes, injunctive and declaratory relief, and reasonable attorney's fees and costs.\r\n\r\n\tAdditionally, the Attorney General may investigate and bring an enforcement action to enjoin any act or practice which is a violation of this act. Upon a showing of a violation, the Attorney General may seek a civil penalty of up to $25,000 per violation. \r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Establishes the Missouri Consent and Likeness Protection Act, which provides requirements for contracts for the use of an individual's identifiable attributes"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1502"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-06T10:55:43Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-06T10:55:43Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2026-01-06T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-06T10:55:43Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nick Schroer",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nick Schroer\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6522S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1502.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=74593",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6522S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-09-06T10:55:43Z",
+    "text_extraction_latest_update": "2026-09-06T10:56:58.446157Z"
+  }
+}

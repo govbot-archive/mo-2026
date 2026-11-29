@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1198",
+  "title": "SB 1198 - Under this act, all public schools shall provide instruction in human growth and development as part of their curriculum.  Topics to be covered include human biology related to pregnancy, human development inside the womb, and visual materials including a high-definition ultrasound video illustrating early organ development and a computer-generated animation depicting fertilization and each stage of fetal growth through birth.  The curriculum shall be presented to students in grades 1-6 in an age-appropriate manner and shall be continued for students in grades 7-8 in a developmentally suitable manner.  High school students shall receive human growth and development instruction as a condition for graduation, with the content integrated into health or science education and aligned with state academic performance standards.  The Department of Elementary and Secondary Education shall develop instructional guidelines, educational materials, teacher training programs, and related resources to support the incorporation of this curriculum, either within existing courses or as a separate course of study.\r\n\r\n\tThis act contains an emergency clause.\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1198 - Under this act, all public schools shall provide instruction in human growth and development as part of their curriculum.  Topics to be covered include human biology related to pregnancy, human development inside the womb, and visual materials including a high-definition ultrasound video illustrating early organ development and a computer-generated animation depicting fertilization and each stage of fetal growth through birth.  The curriculum shall be presented to students in grades 1-6 in an age-appropriate manner and shall be continued for students in grades 7-8 in a developmentally suitable manner.  High school students shall receive human growth and development instruction as a condition for graduation, with the content integrated into health or science education and aligned with state academic performance standards.  The Department of Elementary and Secondary Education shall develop instructional guidelines, educational materials, teacher training programs, and related resources to support the incorporation of this curriculum, either within existing courses or as a separate course of study.\r\n\r\n\tThis act contains an emergency clause.\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Requires public schools to provide instruction in human growth and development"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1198"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Education Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gregory (15), David",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Gregory (15), David\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4867S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1198.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=456",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4867S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T20:00:13.832949Z"
+  }
+}

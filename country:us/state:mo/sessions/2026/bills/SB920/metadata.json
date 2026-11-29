@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 920",
+  "title": "SB 920 - This act prohibits business entities and investment entities, as those terms are defined in the act, that have an ownership interest in more than 50 single-family residential properties or more than 100 residential units in this state may not purchase, acquire, or otherwise obtain an interest in any additional residential properties in this state. Certain exceptions are included in the act. Additionally, sellers of residential property are exempt from liability for any violation of this prohibition.\r\n\r\n\tThe Attorney General (AG) is given authority to bring a cause of action in any circuit court with proper jurisdiction if the AG has reason to believe that a business entity or investment entity or any affiliate or subsidiary thereof has acquired, directly or indirectly, any residential real estate in this state on or after August 28, 2026.  If the court finds that residential real estate has been acquired in violation of this act, the court shall order the sale of the residential real estate not later than 90 days after the order.\r\n\r\n\tThe Missouri Housing Development Commission or non-profit corporation established by the Commission may advise or report to the AG regarding any circumstances where the availability and supply of low and moderate residential housing has been adversely affected by the activities of a business entity or investment entity described in this act.\r\n\r\n\tEvery person who violates the terms of any injunction issued regarding enforcement of this act shall forfeit and pay a civil penalty to the state of Missouri of not more than $250,000 plus costs incurred by the AG enforcing this act or injunction issued under this act.  Costs may be payable to the state legal defense fund.\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 920 - This act prohibits business entities and investment entities, as those terms are defined in the act, that have an ownership interest in more than 50 single-family residential properties or more than 100 residential units in this state may not purchase, acquire, or otherwise obtain an interest in any additional residential properties in this state. Certain exceptions are included in the act. Additionally, sellers of residential property are exempt from liability for any violation of this prohibition.\r\n\r\n\tThe Attorney General (AG) is given authority to bring a cause of action in any circuit court with proper jurisdiction if the AG has reason to believe that a business entity or investment entity or any affiliate or subsidiary thereof has acquired, directly or indirectly, any residential real estate in this state on or after August 28, 2026.  If the court finds that residential real estate has been acquired in violation of this act, the court shall order the sale of the residential real estate not later than 90 days after the order.\r\n\r\n\tThe Missouri Housing Development Commission or non-profit corporation established by the Commission may advise or report to the AG regarding any circumstances where the availability and supply of low and moderate residential housing has been adversely affected by the activities of a business entity or investment entity described in this act.\r\n\r\n\tEvery person who violates the terms of any injunction issued regarding enforcement of this act shall forfeit and pay a civil penalty to the state of Missouri of not more than $250,000 plus costs incurred by the AG enforcing this act or injunction issued under this act.  Costs may be payable to the state legal defense fund.\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates new provisions relating to the acquisition of real property by certain business entities"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb920"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Hearing Conducted S Emerging Issues and Professional Registration Committee",
+      "date": "2026-03-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Emerging Issues and Professional Registration Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nicola, Joe",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Nicola, Joe\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3371S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB920.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=520",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3371S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T18:06:24.570856Z"
+  }
+}

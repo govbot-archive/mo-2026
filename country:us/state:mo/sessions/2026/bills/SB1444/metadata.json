@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1444",
+  "title": "SCS/SB 1444 - The act provides that no person or entity that develops or deploys artificial intelligence (AI) shall advertise or represent to the public that the AI is or is able to act as a mental health professional, as defined in the act, or is capable of providing therapy services, psychotherapy services, or a mental health diagnosis.\r\n\r\n\tA violation under the act shall be considered an unlawful practice under the Missouri Merchandising Practices Act.\r\n\r\n\tThe Attorney General shall enforce the provisions of the act. Any individual may report violations of the act to the Attorney General. If the Attorney General finds that a violation occurred, the Attorney General shall commence a civil action. If the court finds that a violation occurred, the court may grant relief as described in the act. \r\n\r\n\tThe act is substantially similar to provisions in HCS/HBs 1887, 2361, 1913, 2862 & 2321 (2026). \r\nJULIA SHEVELEVA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCS/SB 1444 - The act provides that no person or entity that develops or deploys artificial intelligence (AI) shall advertise or represent to the public that the AI is or is able to act as a mental health professional, as defined in the act, or is capable of providing therapy services, psychotherapy services, or a mental health diagnosis.\r\n\r\n\tA violation under the act shall be considered an unlawful practice under the Missouri Merchandising Practices Act.\r\n\r\n\tThe Attorney General shall enforce the provisions of the act. Any individual may report violations of the act to the Attorney General. If the Attorney General finds that a violation occurred, the Attorney General shall commence a civil action. If the court finds that a violation occurred, the court may grant relief as described in the act. \r\n\r\n\tThe act is substantially similar to provisions in HCS/HBs 1887, 2361, 1913, 2862 & 2321 (2026). \r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates provisions relating to artificial intelligence in mental health"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1444"
+    }
+  ],
+  "actions": [
+    {
+      "description": "SCS Voted Do Pass S General Laws Committee (5255S.04C)",
+      "date": "2026-04-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S General Laws Committee",
+      "date": "2026-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-16T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lewis, Patty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Lewis, Patty\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Committee Substitute - Committee Version",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/SCSfromResearch/SB1444.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "5255S.03I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1444.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=19771",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5255S.03I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:05Z",
+    "text_extraction_latest_update": "2026-07-21T20:10:30.113710Z"
+  }
+}

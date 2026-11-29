@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1482",
+  "title": "SB 1482 - This act modifies provisions relating to abuse and neglect of adult day care program participants, including modifying the definition of \"abuse\" to include financial exploitation, creating a definition of \"neglect\", requiring mandated reporting of abuse or neglect with criminal penalties for failure to report, establishing procedures for investigating reports of abuse or neglect, and establishing procedures for reporting misappropriated property or funds of adult day care program participants.\r\n\r\n\tThis act also modifies provisions relating to abuse and neglect of elderly and disabled persons by adding financial exploitation to the definition of \"abuse\"; adding persons to the list of mandated reporters in current law for in-home services clients, long-term care facilities, and personal care assistance services; requiring certain investigative reports to be confidential; and permitting hearings for persons placed on employee disqualification lists to take place by telephone or electronic means.\r\n\r\n\tThis act establishes procedures for reporting misappropriation of property or funds for patients of certain medical facilities and entities, including hospitals and home health agencies.\r\n\r\n\tFinally, this act makes several technical changes to the current elderly and disabled persons abuse and neglect statutes.\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1482 - This act modifies provisions relating to abuse and neglect of adult day care program participants, including modifying the definition of \"abuse\" to include financial exploitation, creating a definition of \"neglect\", requiring mandated reporting of abuse or neglect with criminal penalties for failure to report, establishing procedures for investigating reports of abuse or neglect, and establishing procedures for reporting misappropriated property or funds of adult day care program participants.\r\n\r\n\tThis act also modifies provisions relating to abuse and neglect of elderly and disabled persons by adding financial exploitation to the definition of \"abuse\"; adding persons to the list of mandated reporters in current law for in-home services clients, long-term care facilities, and personal care assistance services; requiring certain investigative reports to be confidential; and permitting hearings for persons placed on employee disqualification lists to take place by telephone or electronic means.\r\n\r\n\tThis act establishes procedures for reporting misappropriation of property or funds for patients of certain medical facilities and entities, including hospitals and home health agencies.\r\n\r\n\tFinally, this act makes several technical changes to the current elderly and disabled persons abuse and neglect statutes.\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to abuse and neglect of certain persons"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1482"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:19:39Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:19:39Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-30T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:19:39Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Henderson, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Henderson, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6137S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1482.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=54390",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6137S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:19:39Z",
+    "text_extraction_latest_update": "2026-07-22T01:00:55.340306Z"
+  }
+}

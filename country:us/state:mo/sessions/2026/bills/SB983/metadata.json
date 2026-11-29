@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 983",
+  "title": "SCS/SB 983 - Current law requires the Secretary of State and the Director of the Department of Revenue (DOR) to enter into an agreement to match information in the voter registration database with information in the motor vehicle system. This act requires such agreement to include information pertaining to the citizenship status of those within DOR's database.\r\n\r\n\tThis provision is identical to provisions in SCS/SB 986 (2026), SB 1772 (2026), HB 2125 (2026), HB 3227 (2026), HB 3263 (2026), and HB 3493 (2026).\r\n\r\n\tCurrent law requires all applicants for a driver's license to be provided a voter registration application form simultaneously during the transaction. This act requires the Division of Motor Vehicle and Driver Licensing within the Department of Revenue to additionally determine whether an applicant for a driver's license has the requisite proof of citizenship needed to register to vote. Only customers who provide documentation demonstrating that the individual is a United States citizen shall be given the opportunity to register to vote. The Division is required to assist applicants who lack the requisite proof of citizenship needed to register to vote in obtaining such proof.\r\n\r\n\tThis provision is similar a provision in SB 1772 (2026) and the introduced SB 280 (2025).\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCS/SB 983 - Current law requires the Secretary of State and the Director of the Department of Revenue (DOR) to enter into an agreement to match information in the voter registration database with information in the motor vehicle system. This act requires such agreement to include information pertaining to the citizenship status of those within DOR's database.\r\n\r\n\tThis provision is identical to provisions in SCS/SB 986 (2026), SB 1772 (2026), HB 2125 (2026), HB 3227 (2026), HB 3263 (2026), and HB 3493 (2026).\r\n\r\n\tCurrent law requires all applicants for a driver's license to be provided a voter registration application form simultaneously during the transaction. This act requires the Division of Motor Vehicle and Driver Licensing within the Department of Revenue to additionally determine whether an applicant for a driver's license has the requisite proof of citizenship needed to register to vote. Only customers who provide documentation demonstrating that the individual is a United States citizen shall be given the opportunity to register to vote. The Division is required to assist applicants who lack the requisite proof of citizenship needed to register to vote in obtaining such proof.\r\n\r\n\tThis provision is similar a provision in SB 1772 (2026) and the introduced SB 280 (2025).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to voter registration"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb983"
+    }
+  ],
+  "actions": [
+    {
+      "description": "SCS Voted Do Pass S Local Government, Elections and Pensions Committee (3376S.03C)",
+      "date": "2026-02-18T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Local Government, Elections and Pensions Committee",
+      "date": "2026-02-09T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Carter, Jill",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Carter, Jill\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Committee Substitute - Committee Version",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/SCSfromResearch/SB983.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "3376S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB983.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=99",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3376S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T20:43:58.014918Z"
+  }
+}

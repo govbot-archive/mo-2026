@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1757",
+  "title": "SB 1757 - Public Safety & National Guard\r\n\r\n\tPUBLIC SAFETY\r\n\r\n.                Governor                   Senate\r\n\r\nGR           $  370,243,007             $  369,181,527\r\nFEDERAL       1,299,984,104              1,299,984,104\r\nOTHER           612,487,823                612,487,823\r\n.             _____________              _____________\r\nTOTAL        $2,282,714,934             $2,281,653,454\r\n\r\n\r\n\r\n.                House                      Final\r\n\r\nGR                                                    \r\nFEDERAL\r\nOTHER\r\n.             _____________              _____________\r\nTOTAL\r\n\r\n\r\n\r\n\tNATIONAL GUARD\r\n\r\n.                Governor                   Senate\r\n\r\nGR           $   11,138,051             $   11,138,051\r\nFEDERAL          38,449,048                 38,449,048\r\nOTHER             6,984,724                  6,984,724\r\n.             _____________              _____________\r\nTOTAL        $   56,571,823             $   56,571,823\r\n\r\n\r\n\r\n.                House                     Final\r\n\r\nGR                                                    \r\nFEDERAL\r\nOTHER\r\n.             _____________              _____________\r\nTOTAL\r\nADAM KOENIGSFELD",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1757 - Public Safety & National Guard\r\n\r\n\tPUBLIC SAFETY\r\n\r\n.                Governor                   Senate\r\n\r\nGR           $  370,243,007             $  369,181,527\r\nFEDERAL       1,299,984,104              1,299,984,104\r\nOTHER           612,487,823                612,487,823\r\n.             _____________              _____________\r\nTOTAL        $2,282,714,934             $2,281,653,454\r\n\r\n\r\n\r\n.                House                      Final\r\n\r\nGR                                                    \r\nFEDERAL\r\nOTHER\r\n.             _____________              _____________\r\nTOTAL\r\n\r\n\r\n\r\n\tNATIONAL GUARD\r\n\r\n.                Governor                   Senate\r\n\r\nGR           $   11,138,051             $   11,138,051\r\nFEDERAL          38,449,048                 38,449,048\r\nOTHER             6,984,724                  6,984,724\r\n.             _____________              _____________\r\nTOTAL        $   56,571,823             $   56,571,823\r\n\r\n\r\n\r\n.                House                     Final\r\n\r\nGR                                                    \r\nFEDERAL\r\nOTHER\r\n.             _____________              _____________\r\nTOTAL\r\nADAM KOENIGSFELD"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "To appropriate money for the expenses, grants, refunds, and distributions of the Department of Public Safety and the Department of National Guard"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1757"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Appropriations Committee",
+      "date": "2026-05-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Hough, Lincoln",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Hough, Lincoln\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "7437S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1757.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6479096",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "7437S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T19:40:30.307250Z"
+  }
+}

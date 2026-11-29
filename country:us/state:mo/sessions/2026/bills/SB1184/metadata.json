@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1184",
+  "title": "SB 1184 - For any proposed administrative rule submitted by a state agency that will result in the expenditure of public funds by a state entity or political subdivision of greater than $250,000, or will result in a loss of income to an individual or business of greater than $250,000, this act requires the state agency to notify the Joint Committee on Administrative Rules.  The Committee may hold hearings on the proposed rule.  Such proposed rule shall not become effective until approved by the General Assembly through passage of a concurrent resolution.  The provisions of this act will not apply to emergency rules or rules required by federal law or for federal funding.\r\n\r\n\tA state agency shall not file any final order of rulemaking with the Secretary of State until at least 30 days after such final order of rulemaking has been received by the Committee.  Further, a state agency shall not file any notice of proposed rulemaking with the Secretary of State without first receiving from, and including a copy of, the written approval of the Governor.\r\n\r\n\tThis act is similar to SCS/SB 350 (2025) and HB 2554 (2024).\r\nJIM ERTLE",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1184 - For any proposed administrative rule submitted by a state agency that will result in the expenditure of public funds by a state entity or political subdivision of greater than $250,000, or will result in a loss of income to an individual or business of greater than $250,000, this act requires the state agency to notify the Joint Committee on Administrative Rules.  The Committee may hold hearings on the proposed rule.  Such proposed rule shall not become effective until approved by the General Assembly through passage of a concurrent resolution.  The provisions of this act will not apply to emergency rules or rules required by federal law or for federal funding.\r\n\r\n\tA state agency shall not file any final order of rulemaking with the Secretary of State until at least 30 days after such final order of rulemaking has been received by the Committee.  Further, a state agency shall not file any notice of proposed rulemaking with the Secretary of State without first receiving from, and including a copy of, the written approval of the Governor.\r\n\r\n\tThis act is similar to SCS/SB 350 (2025) and HB 2554 (2024).\r\nJIM ERTLE"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Requires the General Assembly to approve proposed administrative rules with a fiscal note over $250,000"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1184"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Government Efficiency Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schroer, Nick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schroer, Nick\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5023S.02I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1184.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=337",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5023S.02I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T23:08:58.226067Z"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1423",
+  "title": "SCS/SB 1423 - This act requires a candidate applying for licensure as a physician to submit to a criminal background check and furnish certain educational and experience documents.  This act also allows the Board of Registration for the Healing Arts to require applicants to list all licenses to practice as a physician currently or previously held in another state, territory, or country and to disclose any past or pending investigations, discipline, or sanctions for such licenses.  The Board may also obtain a report on the applicant from the National Practitioner Data Bank or the Federation of State Medical Boards.\r\n\r\n\tThis act is identical to HB 2976 (2026), substantially similar to provisions in SCS/SB 292 (2025), and similar to provisions in SB 1030 (2024), SB 1251 (2024), HB 2349 (2024), HB 2753 (2025), HB 1279 (2023), SB 511 (2023),  and SB 538 (2021).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCS/SB 1423 - This act requires a candidate applying for licensure as a physician to submit to a criminal background check and furnish certain educational and experience documents.  This act also allows the Board of Registration for the Healing Arts to require applicants to list all licenses to practice as a physician currently or previously held in another state, territory, or country and to disclose any past or pending investigations, discipline, or sanctions for such licenses.  The Board may also obtain a report on the applicant from the National Practitioner Data Bank or the Federation of State Medical Boards.\r\n\r\n\tThis act is identical to HB 2976 (2026), substantially similar to provisions in SCS/SB 292 (2025), and similar to provisions in SB 1030 (2024), SB 1251 (2024), HB 2349 (2024), HB 2753 (2025), HB 1279 (2023), SB 511 (2023),  and SB 538 (2021).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the licensure of physicians"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1423"
+    }
+  ],
+  "actions": [
+    {
+      "description": "SCS Voted Do Pass S Emerging Issues and Professional Registration Committee (5640S.02C)",
+      "date": "2026-03-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Emerging Issues and Professional Registration Committee",
+      "date": "2026-02-17T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Emerging Issues and Professional Registration Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-10T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Crawford, Sandy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Crawford, Sandy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Committee Substitute - Committee Version",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/SCSfromResearch/SB1423.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "5640S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1423.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=11075",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5640S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T19:48:01.072411Z"
+  }
+}

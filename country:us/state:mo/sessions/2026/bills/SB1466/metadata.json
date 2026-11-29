@@ -1,0 +1,131 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1466",
+  "title": "SB 1466 - This act modifies provisions relating to funds for veteran services, including services funded from moneys from the Veterans Commission Capital Improvement Trust Fund and fees deposited in the Missouri Veterans' Health and Care Fund.\r\n\r\n\tThis act provides that funds totaling no more than $500,000 from the Veterans Commission Capital Improvement Trust Fund shall be used for the restoration, renovation, and maintenance of a memorial or museum dedicated to Missouri and United States veterans in Perry County. \r\n\r\n\tAdditionally, funds allocated in the Missouri Veterans' Health and Care Fund as administrative and processing fees for duties related to medical cannabis by the Department of Health and Senior Services may be appropriated for services, programs, or projects dedicated to addressing the mental health needs of veterans.\r\n\r\n\tThis act is similar to HB 1828 (2026), HB 2244 (2026), SB 745 (2025), and HB 1482 (2025).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1466 - This act modifies provisions relating to funds for veteran services, including services funded from moneys from the Veterans Commission Capital Improvement Trust Fund and fees deposited in the Missouri Veterans' Health and Care Fund.\r\n\r\n\tThis act provides that funds totaling no more than $500,000 from the Veterans Commission Capital Improvement Trust Fund shall be used for the restoration, renovation, and maintenance of a memorial or museum dedicated to Missouri and United States veterans in Perry County. \r\n\r\n\tAdditionally, funds allocated in the Missouri Veterans' Health and Care Fund as administrative and processing fees for duties related to medical cannabis by the Department of Health and Senior Services may be appropriated for services, programs, or projects dedicated to addressing the mental health needs of veterans.\r\n\r\n\tThis act is similar to HB 1828 (2026), HB 2244 (2026), SB 745 (2025), and HB 1482 (2025).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Provides for the distribution of moneys related to gaming for a veterans memorial or museum in Perry County and of moneys related to medical cannabis for veteran services"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1466"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Local Government, Elections and Pensions Committee",
+      "date": "2026-03-30T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Local Government, Elections and Pensions Committee",
+      "date": "2026-03-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Burger, Jamie",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Burger, Jamie\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6233S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1466.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=36593",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6233S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T17:44:02.526278Z"
+  }
+}

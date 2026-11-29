@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1174",
+  "title": "SB 1174 - Under current law, if the statements on any absentee ballot envelope have not been completed, the ballot must be rejected. This act stipulates that a ballot shall also be rejected if the:\r\n\t\u2022\tVoter has failed to sign the oath;\r\n\t\u2022\tSignature on the envelope does not appear to be valid;\r\n\t\u2022\tOath has failed to be verified;\r\n\t\u2022\tAbsentee ballot has been rejected for any other reason provided by law; or\r\n\t\u2022\tVoter is otherwise found disqualified to vote.\r\n\r\n\tIf one of the foregoing has been found by the election authority then the ballot shall be rejected and the election authority shall write \"Rejected\" on the face of the envelope and give the reason.\r\n\r\n\tThe election authority must promptly notify any voter if his or her absentee ballot has been rejected and the deadline and procedures for curing the defect for which the ballot was rejected.\r\n\r\n\tThis act is identical to SB 408 (2025), SB 1345 (2024) and HB 2404 (2024), substantially similar to SB 149 (2023), HB 864 (2023), SB 900 (2022), and SB 266 (2021) and similar to SB 210 (2023) and HB 1184 (2023).\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1174 - Under current law, if the statements on any absentee ballot envelope have not been completed, the ballot must be rejected. This act stipulates that a ballot shall also be rejected if the:\r\n\t\u2022\tVoter has failed to sign the oath;\r\n\t\u2022\tSignature on the envelope does not appear to be valid;\r\n\t\u2022\tOath has failed to be verified;\r\n\t\u2022\tAbsentee ballot has been rejected for any other reason provided by law; or\r\n\t\u2022\tVoter is otherwise found disqualified to vote.\r\n\r\n\tIf one of the foregoing has been found by the election authority then the ballot shall be rejected and the election authority shall write \"Rejected\" on the face of the envelope and give the reason.\r\n\r\n\tThe election authority must promptly notify any voter if his or her absentee ballot has been rejected and the deadline and procedures for curing the defect for which the ballot was rejected.\r\n\r\n\tThis act is identical to SB 408 (2025), SB 1345 (2024) and HB 2404 (2024), substantially similar to SB 149 (2023), HB 864 (2023), SB 900 (2022), and SB 266 (2021) and similar to SB 210 (2023) and HB 1184 (2023).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to rejected absentee ballots"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1174"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Mosley, Angela",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Mosley, Angela\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "3813S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1174.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=682",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "3813S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T19:38:19.545006Z"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 948",
+  "title": "Provides that parents shall have the fundamental right to direct the upbringing, education, health care, and mental health of their children free from government interference",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SS/SB 948 - This act provides that a parent has a fundamental right to direct the upbringing, education, health care, and mental health of such parent's child free from government interference.  A governmental authority shall not restrict parental rights unless such authority demonstrates that the restriction is essential to further a compelling governmental interest and is the least restrictive means of furthering that compelling interest.  This provision applies to all state and local laws, resolutions, and ordinances and to the implementation of such laws, resolutions, and ordinances.  (Section 1.390)\r\n\r\n\tThe act outlines certain parental rights that are exclusively reserved to a parent without obstruction by or interference from this state, any political subdivision of the state, any governmental entity, or any other institution.  Under the act, parents shall have the right to:\r\n\t(1)  Direct the education of the child;\r\n\t(2)  Access and review all written and electronic educational records of the child; \r\n\t(3)  Direct the child's upbringing;\r\n\t(4)  Direct the child's moral or religious training; \r\n\t(5)  Consent in writing to all physical and mental health care decisions for the child;\r\n\t(6)  Access and review all health and medical records of the child;\r\n\t(7)  Consent in writing before a biometric scan of the child is made, shared, or stored; \r\n\t(8)  Consent in writing before any record of the child's blood or DNA is created, stored, or shared, unless authorized pursuant to a court order;\r\n\t(9)  Consent in writing before any governmental authority makes a video or voice recording of the child, unless, without abrogating rights secured under the Fourth Amendment to the United States Constitution, such recording is made as part of an event or circumstance described in the act;\r\n\t(10)  Be notified promptly if a governmental authority suspects that abuse, neglect, or a criminal offense has been committed against the child, unless such notification is reasonably believed to be likely to endanger the life or physical safety of the child; \r\n\t(11)  Opt the child out of any personal analysis, evaluation, survey, or data collection by a school district except what is necessary and essential for establishing a student's educational record for a student of the school district; \r\n\t(12)  Excuse a child from school attendance for religious purposes;\r\n\t(13)  Participate in parent-teacher organizations and other school organizations that are sanctioned by the board of education of a school district;\r\n\t(14)  Receive, upon first contact with a representative of the Department of Social Services, an accurate written itemization containing all details of allegations of child abuse or neglect of the child, excluding only the name of the person who made the allegations; and\r\n\t(15)  View a publicly available, easily accessible accounting of all financial transactions conducted with school district funds without being required to submit a formal request or otherwise make direct contact with the school district to access such information. \r\n\r\n\tExcept for law enforcement personnel, a governmental authority shall not encourage or coerce a child to withhold information from the child's parent; nor shall a governmental authority withhold from a child's parent information that is relevant to the physical, emotional, or mental health of the child.\r\n\r\n\tA parent who believes his or her rights have been violated under this act may assert that violation as a claim or defense in a judicial or administrative proceeding, regardless of whether the government is a party to the proceeding, and obtain appropriate relief against the government, including declaratory relief, injunctive relief, compensatory damages, and reasonable attorney's fees and costs.  (Section 1.391)\t\t\r\n\r\n\tAdditionally, each school district shall maintain an easily accessible online record of all money the district receives and spends.  Each public school within a school district shall prominently link to the district's financial ledger on the school's own website.  (Section 162.192)\r\n\r\n\tThe act additionally repeals provisions authorizing minors to consent to medical treatment or procedures involving venereal disease and drug or substance abuse.  (Section 431.061)\t\t\r\n\tThis act is similar to HB 2426 (2026).\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Provides that parents shall have the fundamental right to direct the upbringing, education, health care, and mental health of their children free from government interference"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb948"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Informal Calendar S Bills for Perfection",
+      "date": "2026-05-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Bill Placed on Informal Calendar",
+      "date": "2026-02-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "SA 3 to SS S offered (Carter)--(5621S05.09S)",
+      "date": "2026-02-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "SA 2 to SS S offered & adopted (Beck)--(5621S05.04S)",
+      "date": "2026-02-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "SA 1 to SS S offered & adopted (Nurrenbern)--(5621S05.02S)",
+      "date": "2026-02-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "SS S offered (Brattin)--(5621S.05F)",
+      "date": "2026-02-02T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Reported from S Education Committee",
+      "date": "2026-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Voted Do Pass S Education Committee",
+      "date": "2026-01-29T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Education Committee",
+      "date": "2026-01-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Education Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-09-27T12:13:39Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rick Brattin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Rick Brattin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5621S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB948.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "2/2/2026 - SA 2 to SS S offered & adopted (Beck)--(5621S05.04S)\r\n                    \r\n                        2/2/2026 - Adopted",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?handler=AmendmentPdf&year=2026&amendmentId=11",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "2/2/2026 - SA 1 to SS S offered & adopted (Nurrenbern)--(5621S05.02S)\r\n                    \r\n                        2/2/2026 - Adopted",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?handler=AmendmentPdf&year=2026&amendmentId=14",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "2/2/2026 - SS S offered (Brattin)--(5621S.05F)\r\n                    \r\n                        2/2/2026 - Offered",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?handler=AmendmentPdf&year=2026&amendmentId=1",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "2/2/2026 - SA 3 to SS S offered (Carter)--(5621S05.09S)\r\n                    \r\n                        2/2/2026 - Offered",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?handler=AmendmentPdf&year=2026&amendmentId=12",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=483",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5621S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-09-27T12:13:39Z",
+    "text_extraction_latest_update": "2026-09-27T12:15:00.482391Z"
+  }
+}

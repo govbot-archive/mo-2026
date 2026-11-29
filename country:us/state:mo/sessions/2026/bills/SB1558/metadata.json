@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1558",
+  "title": "SB 1558 - This act provides that private schools serving students from prekindergarten through 12th grade shall not be civilly liable for designating restrooms and changing areas for the exclusive use of males or females only, based on the biological sex listed on an individual's original birth certificate.  Exceptions are allowed for maintenance staff, emergency medical assistance, or parents accompanying children aged eight or younger with school permission.  \r\n\r\n\tAdditionally, political subdivisions are prohibited from passing rules that would prevent private schools from establishing single-sex facilities.  Any political subdivision that violates this act shall cover the private school\u2019s legal costs in any resulting lawsuit.\t\r\n\r\n\tThe act contains an emergency clause. \t\r\n\r\n\tThis act is identical to HCS/HB 1197 (2025) and to provisions in SCS/HCS/HB 2335 (2026), SCS/HCS/HB 2682 (2026), SCS/HCS/HB 2748 (2026), SCS/HCS/HBs 2913 & 3228, HCS/SS/SB 38 (2025), and in HCS/SS/SB 160 (2025), and is similar to HCS/HB 1893 (2026).\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1558 - This act provides that private schools serving students from prekindergarten through 12th grade shall not be civilly liable for designating restrooms and changing areas for the exclusive use of males or females only, based on the biological sex listed on an individual's original birth certificate.  Exceptions are allowed for maintenance staff, emergency medical assistance, or parents accompanying children aged eight or younger with school permission.  \r\n\r\n\tAdditionally, political subdivisions are prohibited from passing rules that would prevent private schools from establishing single-sex facilities.  Any political subdivision that violates this act shall cover the private school\u2019s legal costs in any resulting lawsuit.\t\r\n\r\n\tThe act contains an emergency clause. \t\r\n\r\n\tThis act is identical to HCS/HB 1197 (2025) and to provisions in SCS/HCS/HB 2335 (2026), SCS/HCS/HB 2682 (2026), SCS/HCS/HB 2748 (2026), SCS/HCS/HBs 2913 & 3228, HCS/SS/SB 38 (2025), and in HCS/SS/SB 160 (2025), and is similar to HCS/HB 1893 (2026).\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Provides that private schools shall not be civilly liable for establishing single-sex restrooms and changing rooms"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1558"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Education Committee",
+      "date": "2026-03-31T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Education Committee",
+      "date": "2026-03-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Education Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-14T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Henderson, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Henderson, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6741S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1558.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=872603",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6741S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T18:36:18.881699Z"
+  }
+}

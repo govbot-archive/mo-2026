@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1326",
+  "title": "SB 1326 - This act establishes the \"Daylight Saving as New Standard Time Pact\" consisting of Missouri and any other state desiring to permanently change daylight saving time to a new standard time.\r\n\r\n\tOn the effective date of the act, Missouri will switch clocks to daylight saving time for the last time and daylight saving time will be eliminated.  The time formerly known as daylight saving time will become standard time.\r\n\r\n\tIf the federal government enforces current provisions of federal law, Missouri shall follow standard time.  If the federal government adopts daylight saving time as the new standard, then Missouri shall set clocks to conform with the new standard time.\r\n\r\n\tThis act is identical to SB 534 (2025) and HCS/HBs 1471 et al. (2024).\r\nJIM ERTLE",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1326 - This act establishes the \"Daylight Saving as New Standard Time Pact\" consisting of Missouri and any other state desiring to permanently change daylight saving time to a new standard time.\r\n\r\n\tOn the effective date of the act, Missouri will switch clocks to daylight saving time for the last time and daylight saving time will be eliminated.  The time formerly known as daylight saving time will become standard time.\r\n\r\n\tIf the federal government enforces current provisions of federal law, Missouri shall follow standard time.  If the federal government adopts daylight saving time as the new standard, then Missouri shall set clocks to conform with the new standard time.\r\n\r\n\tThis act is identical to SB 534 (2025) and HCS/HBs 1471 et al. (2024).\r\nJIM ERTLE"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Establishes the \"Daylight Saving as New Standard Time Pact\""
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1326"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nicola, Joe",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Nicola, Joe\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5081S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1326.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=170",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5081S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T21:25:14.180841Z"
+  }
+}

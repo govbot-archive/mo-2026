@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1144",
+  "title": "SB 1144 - This act changes the composition of the St. Charles City-County Library Board of Trustees.  Currently, the board consists of nine members, with five members appointed by the St. Charles County Executive and four members appointed by the mayor of the city of St. Charles.  Beginning with appointments made after January 1, 2027, this act provides that the four city-appointed members shall be selected by the mayors of the four most populous cities in the county, as determined by the decennial census.\r\n\r\n\tThis act is identical to HCS/HBs 1728, 2161, & 1830 (2026), HB 1405 (2025), and to a provision in HCS/SS#2/SCS/SB 1023 (2026).\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1144 - This act changes the composition of the St. Charles City-County Library Board of Trustees.  Currently, the board consists of nine members, with five members appointed by the St. Charles County Executive and four members appointed by the mayor of the city of St. Charles.  Beginning with appointments made after January 1, 2027, this act provides that the four city-appointed members shall be selected by the mayors of the four most populous cities in the county, as determined by the decennial census.\r\n\r\n\tThis act is identical to HCS/HBs 1728, 2161, & 1830 (2026), HB 1405 (2025), and to a provision in HCS/SS#2/SCS/SB 1023 (2026).\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Changes the composition of the St. Charles City-County Library Board of Trustees"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1144"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schnelting, Adam",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schnelting, Adam\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4641S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1144.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=366",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4641S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T17:50:46.400100Z"
+  }
+}

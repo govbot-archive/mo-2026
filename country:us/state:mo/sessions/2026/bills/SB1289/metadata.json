@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1289",
+  "title": "SB 1289 - This act modifies the required amount of motor vehicle liability insurance.  The required amount of coverage for bodily injury or death is increased from $25,000 to $50,000 for one person, and from $50,000 to $100,000 for bodily injury or death to two or more persons in any one accident, and from $25,000 to $50,000 for injury to or destruction of property of others in any one accident.  Currently, any underinsured motor vehicle coverage with less than two times the limits for bodily injury or death under current law shall be construed to provide coverage in excess of the liability coverage of any underinsured motor vehicle involved in the accident.  This act provides that any underinsured motor vehicle coverage shall be construed to provide coverage in excess of the liability coverage of any motor vehicle involved in the accident. \r\n\r\n\tThis act is identical to SB 1438 (2026) and HB 2082 (2026).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1289 - This act modifies the required amount of motor vehicle liability insurance.  The required amount of coverage for bodily injury or death is increased from $25,000 to $50,000 for one person, and from $50,000 to $100,000 for bodily injury or death to two or more persons in any one accident, and from $25,000 to $50,000 for injury to or destruction of property of others in any one accident.  Currently, any underinsured motor vehicle coverage with less than two times the limits for bodily injury or death under current law shall be construed to provide coverage in excess of the liability coverage of any underinsured motor vehicle involved in the accident.  This act provides that any underinsured motor vehicle coverage shall be construed to provide coverage in excess of the liability coverage of any motor vehicle involved in the accident. \r\n\r\n\tThis act is identical to SB 1438 (2026) and HB 2082 (2026).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Increases motor vehicle liability coverage requirements"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1289"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Insurance and Banking Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:05Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gregory (15), David",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Gregory (15), David\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5585S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1289.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=463",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5585S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:05Z",
+    "text_extraction_latest_update": "2026-07-21T20:55:08.223242Z"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 910",
+  "title": "SCS/SB 910 - This act modifies the current offense of abuse of an elderly person, a person with a disability, or a vulnerable person.  Under this act, a person shall commit the offense if he or she:  (1) purposely engages in more than one incident in which purposeful and unreasonable conduct causes emotional distress and a reasonable person would know that such conduct would cause a reasonable elderly, disabled, or vulnerable person to suffer substantial emotion distress; (2) intentionally fails to provide reasonable care, goods, or services that would cause a reasonable elderly, disabled, or vulnerable person to suffer actual physical or emotional distress; or (3) knowingly acts or fails to act in a manner that results in a grave risk to the life, body, or health of an elderly, disabled, or vulnerable person.\r\n\r\n\tUnder current law, this offense is a class A misdemeanor.  Under this act, the offense of abuse of an elderly person, a person with a disability, or a vulnerable person is a class E felony.\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCS/SB 910 - This act modifies the current offense of abuse of an elderly person, a person with a disability, or a vulnerable person.  Under this act, a person shall commit the offense if he or she:  (1) purposely engages in more than one incident in which purposeful and unreasonable conduct causes emotional distress and a reasonable person would know that such conduct would cause a reasonable elderly, disabled, or vulnerable person to suffer substantial emotion distress; (2) intentionally fails to provide reasonable care, goods, or services that would cause a reasonable elderly, disabled, or vulnerable person to suffer actual physical or emotional distress; or (3) knowingly acts or fails to act in a manner that results in a grave risk to the life, body, or health of an elderly, disabled, or vulnerable person.\r\n\r\n\tUnder current law, this offense is a class A misdemeanor.  Under this act, the offense of abuse of an elderly person, a person with a disability, or a vulnerable person is a class E felony.\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies the offense of abuse of elderly, disabled, or vulnerable persons"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb910"
+    }
+  ],
+  "actions": [
+    {
+      "description": "SCS Voted Do Pass S General Laws Committee (5155S.03C)",
+      "date": "2026-04-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S General Laws Committee",
+      "date": "2026-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schnelting, Adam",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schnelting, Adam\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Committee Substitute - Committee Version",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/SCSfromResearch/SB910.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "5155S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB910.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=357",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5155S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T18:09:09.161908Z"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1267",
+  "title": "SB 1267 - Under this act, a hospital that is not in material compliance with federal hospital price transparency laws on the date that items or services are purchased from, or provided to a patient by, the hospital shall not initiate or pursue a collection action against the patient for a debt owed for the items or services.  The patient may file suit against the hospital for a prohibited collection and the hospital, if found to be materially out of compliance with federal price transparency laws, shall refund any amount of debt the payor has paid, pay a penalty to the patient in an amount equal to the debt, dismiss or cause to be dismissed any court action with prejudice and pay the patient's attorney fees and costs, and remove or cause to be removed any report made to a consumer reporting agency relating to the debt.\r\n\r\n\tThis act is identical to SB 336 (2025), SB 1212 (2024), and HB 1161 (2023).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1267 - Under this act, a hospital that is not in material compliance with federal hospital price transparency laws on the date that items or services are purchased from, or provided to a patient by, the hospital shall not initiate or pursue a collection action against the patient for a debt owed for the items or services.  The patient may file suit against the hospital for a prohibited collection and the hospital, if found to be materially out of compliance with federal price transparency laws, shall refund any amount of debt the payor has paid, pay a penalty to the patient in an amount equal to the debt, dismiss or cause to be dismissed any court action with prejudice and pay the patient's attorney fees and costs, and remove or cause to be removed any report made to a consumer reporting agency relating to the debt.\r\n\r\n\tThis act is identical to SB 336 (2025), SB 1212 (2024), and HB 1161 (2023).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to hospital price transparency laws"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1267"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Hearing Conducted S Families, Seniors and Health Committee",
+      "date": "2026-02-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Families, Seniors and Health Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Moon, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Moon, Mike\\r\\n                                \"}",
+      "organization_id": null
+    },
+    {
+      "name": "Coleman, Mary Elizabeth",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Coleman, Mary Elizabeth\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5413S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1267.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=391",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5413S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T21:29:10.694747Z"
+  }
+}

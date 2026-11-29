@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1132",
+  "title": "SB 1132 - Current law permits and regulates the usage of automatic tabulating equipment, electronic voting machines, and voting machines in elections. This act repeals those provisions and, except as provided below, requires all ballots to be cast in paper form and hand-counted, as stipulated in law.\r\n\r\n\tThe act allows for the use of voting machines designed for accessibility by individuals with disabilities. Such machines shall comply with federal Help America Vote Act. Additionally, such machines shall print out a paper ballot showing distinguishing marks next to the voter's choices. The paper ballot printed out shall be identical to the paper ballot used in all other instances at the election.\r\n\r\n\tThe Secretary of State shall maintain a database containing the names of all individuals who are eligible to use a voting machine designed for accessibility. The database shall be updated as changes are made and every 30 days election authorities shall be given an updated list of registered voters in the jurisdiction of the election authority who are eligible to use such machines.\r\n\r\n\tThis act is identical to SB 917 (2024) and certain provisions in SB 832 (2024) and SB 98 (2023).\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1132 - Current law permits and regulates the usage of automatic tabulating equipment, electronic voting machines, and voting machines in elections. This act repeals those provisions and, except as provided below, requires all ballots to be cast in paper form and hand-counted, as stipulated in law.\r\n\r\n\tThe act allows for the use of voting machines designed for accessibility by individuals with disabilities. Such machines shall comply with federal Help America Vote Act. Additionally, such machines shall print out a paper ballot showing distinguishing marks next to the voter's choices. The paper ballot printed out shall be identical to the paper ballot used in all other instances at the election.\r\n\r\n\tThe Secretary of State shall maintain a database containing the names of all individuals who are eligible to use a voting machine designed for accessibility. The database shall be updated as changes are made and every 30 days election authorities shall be given an updated list of registered voters in the jurisdiction of the election authority who are eligible to use such machines.\r\n\r\n\tThis act is identical to SB 917 (2024) and certain provisions in SB 832 (2024) and SB 98 (2023).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies procedures for counting ballots"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1132"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Local Government, Elections and Pensions Committee",
+      "date": "2026-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brown (26), Ben",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Brown (26), Ben\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4599S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1132.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=258",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4599S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T21:27:39.673894Z"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 866",
+  "title": "SB 866 - Currently, no more than 1% of the total agricultural acreage in the state may be owned by an alien or foreign business. The act prohibits an alien or foreign business from acquiring agricultural land in the state beginning August 28, 2026.\r\n\r\n\tBeginning August 28, 2026, all proposed transfers of agricultural land held by an alien or foreign business in the state shall be submitted to the Department of Agriculture to determine whether such transfers are conveyed in accordance with the prohibition on foreign ownership of agricultural land under the act. \r\n\r\n\tThe act is identical to SB 123 (2025), HB 725 (2025), SB 786 (2024), a provision in SB 924 (2024), HB 1571 (2024), HB 2138 (2024), HB 2928 (2024), SB 144 (2023), provisions in SCS/SBs 332 & 334, 541 & 144 (2023), SB 791 (2022), HB 1947 (2022), SB 243 (2021), HB 1136 (2021), HB 1492 (2020), substantially similar to a provision in CCS/SS/SCS/HCS/HB 903, 465, 430 & 499 (2023), and similar to HB 672 (2025), a provision in SCS/SB 217 (2025), a provision in SB 250 (2025), a provision in SCS/SB 734 (2024), SB 9 (2023). \r\nJULIA SHEVELEVA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 866 - Currently, no more than 1% of the total agricultural acreage in the state may be owned by an alien or foreign business. The act prohibits an alien or foreign business from acquiring agricultural land in the state beginning August 28, 2026.\r\n\r\n\tBeginning August 28, 2026, all proposed transfers of agricultural land held by an alien or foreign business in the state shall be submitted to the Department of Agriculture to determine whether such transfers are conveyed in accordance with the prohibition on foreign ownership of agricultural land under the act. \r\n\r\n\tThe act is identical to SB 123 (2025), HB 725 (2025), SB 786 (2024), a provision in SB 924 (2024), HB 1571 (2024), HB 2138 (2024), HB 2928 (2024), SB 144 (2023), provisions in SCS/SBs 332 & 334, 541 & 144 (2023), SB 791 (2022), HB 1947 (2022), SB 243 (2021), HB 1136 (2021), HB 1492 (2020), substantially similar to a provision in CCS/SS/SCS/HCS/HB 903, 465, 430 & 499 (2023), and similar to HB 672 (2025), a provision in SCS/SB 217 (2025), a provision in SB 250 (2025), a provision in SCS/SB 734 (2024), SB 9 (2023). \r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to foreign ownership of agricultural land"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb866"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Agriculture, Food Production and Outdoor Resources Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Beck, Doug",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Beck, Doug\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4280S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB866.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=88",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4280S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T22:58:03.640262Z"
+  }
+}

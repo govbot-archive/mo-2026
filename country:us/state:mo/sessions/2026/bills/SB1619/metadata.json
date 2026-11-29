@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1619",
+  "title": "SB 1619 - Under current law, a public employee that is also a member of the National Guard or any reserve component of the Armed Forces of the United States is entitled to a leave of absence from their duties as a public employee, while engaged in the performance of their duty to the service of the United States. This act extends those same provisions to volunteer firefighters other than provisions relating to monetary compensation.\r\n\r\n\tUnder current law, a public employee who is serving in the Missouri National Guard or an Armed forces reserve component shall be entitled to a leave of absence from their employment duties for a period not to exceed 120 hours in any fiscal year. This act changes that time period to 38 working days in any federal fiscal year.\r\n\r\n\tThis act is identical to HB 2940 (2026).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1619 - Under current law, a public employee that is also a member of the National Guard or any reserve component of the Armed Forces of the United States is entitled to a leave of absence from their duties as a public employee, while engaged in the performance of their duty to the service of the United States. This act extends those same provisions to volunteer firefighters other than provisions relating to monetary compensation.\r\n\r\n\tUnder current law, a public employee who is serving in the Missouri National Guard or an Armed forces reserve component shall be entitled to a leave of absence from their employment duties for a period not to exceed 120 hours in any fiscal year. This act changes that time period to 38 working days in any federal fiscal year.\r\n\r\n\tThis act is identical to HB 2940 (2026).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to leaves of absence for members of the National Guard and Armed Forces Reserves"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1619"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Veterans and Military Affairs Committee",
+      "date": "2026-03-24T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Veterans and Military Affairs Committee",
+      "date": "2026-02-24T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Veterans and Military Affairs Committee",
+      "date": "2026-02-12T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-03T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Nicola, Joe",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Nicola, Joe\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6920S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1619.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=3237691",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6920S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T19:47:53.719172Z"
+  }
+}

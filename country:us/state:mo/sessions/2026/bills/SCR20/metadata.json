@@ -1,0 +1,98 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SCR 20",
+  "title": "SCR 20 - Petitions Congress to submit a constitutional amendment to the states that provides that the states, within their respective jurisdictions, may reasonably regulate and limit the spending of money to influence campaigns, elections, or ballot measures, and that in doing so may distinguish between natural persons and artificial entities, such as corporations, unions and artificial intelligence.\r\n\r\n\tThis concurrent resolution is substantially similar to HCR 38 (2012).\r\nSCOTT SVAGERA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "concurrent resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCR 20 - Petitions Congress to submit a constitutional amendment to the states that provides that the states, within their respective jurisdictions, may reasonably regulate and limit the spending of money to influence campaigns, elections, or ballot measures, and that in doing so may distinguish between natural persons and artificial entities, such as corporations, unions and artificial intelligence.\r\n\r\n\tThis concurrent resolution is substantially similar to HCR 38 (2012).\r\nSCOTT SVAGERA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Petitions Congress to submit a constitutional amendment to the states relating to campaign finance"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-scr20"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred S Rules, Joint Rules, Resolutions and Ethics Committee",
+      "date": "2026-02-23T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S Offered",
+      "date": "2026-02-19T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "McCreery, Tracy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            McCreery, Tracy\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6495S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SCR20.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=5548873",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6495S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T20:37:29.702526Z"
+  }
+}

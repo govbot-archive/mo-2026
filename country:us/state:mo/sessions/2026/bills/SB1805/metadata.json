@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1805",
+  "title": "SB 1805 - Under this act, certain school districts shall no longer receive hold-harmless state aid payments or Small Schools Grant payments.  Additionally, certain school districts shall have their foundation formula payments calculated using a new definition of the term \"local effort\" that is based on 2024 property values and local revenue from fiscal year 2025, rather than the 2004 property values and fiscal year 2005 revenue as provided under current law.\r\n\r\n\tThe following school districts shall not receive hold-harmless state aid payments or Small Schools Grant payments:  Northwestern, Keytesville, Blackwater, Cooper County, Otterville, Pilot Grove, and Higbee.  (Subsection 1)\r\n\r\n\tThe following school districts shall receive foundation formula payments calculated using a definition of the term \"local effort\" based on 2024 property values and fiscal year 2025 local revenue receipts, as provided in the act:  Prairie Home, Brunswick, New Franklin, and Glasgow.  Additionally, these school districts shall not receive state aid under hold harmless adjustments or the Small Schools Grant.  (Subsection 2)\r\n\r\n\tThe following school districts shall receive foundation formula payments calculated using a definition of the term \"local effort\" based on 2024 property values and fiscal year 2025 local revenue receipts, as provided in the act:  Salisbury, Boonville, Fayette, and Westran.  None of these school districts shall receive state aid under hold harmless adjustments.  (Subsection 3)\r\n\r\n\tThis act is identical to SB 1736 (2026).\r\nOLIVIA SHANNON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1805 - Under this act, certain school districts shall no longer receive hold-harmless state aid payments or Small Schools Grant payments.  Additionally, certain school districts shall have their foundation formula payments calculated using a new definition of the term \"local effort\" that is based on 2024 property values and local revenue from fiscal year 2025, rather than the 2004 property values and fiscal year 2005 revenue as provided under current law.\r\n\r\n\tThe following school districts shall not receive hold-harmless state aid payments or Small Schools Grant payments:  Northwestern, Keytesville, Blackwater, Cooper County, Otterville, Pilot Grove, and Higbee.  (Subsection 1)\r\n\r\n\tThe following school districts shall receive foundation formula payments calculated using a definition of the term \"local effort\" based on 2024 property values and fiscal year 2025 local revenue receipts, as provided in the act:  Prairie Home, Brunswick, New Franklin, and Glasgow.  Additionally, these school districts shall not receive state aid under hold harmless adjustments or the Small Schools Grant.  (Subsection 2)\r\n\r\n\tThe following school districts shall receive foundation formula payments calculated using a definition of the term \"local effort\" based on 2024 property values and fiscal year 2025 local revenue receipts, as provided in the act:  Salisbury, Boonville, Fayette, and Westran.  None of these school districts shall receive state aid under hold harmless adjustments.  (Subsection 3)\r\n\r\n\tThis act is identical to SB 1736 (2026).\r\nOLIVIA SHANNON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies the calculation of state aid for certain school districts"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1805"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Education Committee",
+      "date": "2026-05-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-26T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lewis, Patty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Lewis, Patty\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "7371S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1805.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6626021",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "7371S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:03Z",
+    "text_extraction_latest_update": "2026-07-21T18:10:55.527851Z"
+  }
+}

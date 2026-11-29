@@ -1,0 +1,99 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1742",
+  "title": "SB 1742 - This act requires a railroad train or light engine used in connection with the movement of freight be operated by a crew consisting of not fewer than two qualified crew members. This two person requirement shall not apply to helper services, as defined in the act, hostler services, as defined in the act, or movement of a train for the purpose of loading or unloading a freight, provided the train is operated at a speed not exceeding ten miles per hour. \r\n\r\n\tAny person or railroad carrier who willfully violates this act shall be subject to fines as described in the act.\r\n\r\n\tThis act shall become effective only upon a final judgment that affirms the validity of the Federal Railroad Administration's two-person crew rule has been entered.\r\n\r\n\tThis act is identical to HB 3349 (2026), HB 3462 (2026), and provisions contained in HB 2385 (2026).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1742 - This act requires a railroad train or light engine used in connection with the movement of freight be operated by a crew consisting of not fewer than two qualified crew members. This two person requirement shall not apply to helper services, as defined in the act, hostler services, as defined in the act, or movement of a train for the purpose of loading or unloading a freight, provided the train is operated at a speed not exceeding ten miles per hour. \r\n\r\n\tAny person or railroad carrier who willfully violates this act shall be subject to fines as described in the act.\r\n\r\n\tThis act shall become effective only upon a final judgment that affirms the validity of the Federal Railroad Administration's two-person crew rule has been entered.\r\n\r\n\tThis act is identical to HB 3349 (2026), HB 3462 (2026), and provisions contained in HB 2385 (2026).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to crew member requirements for certain rail operations"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1742"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Transportation, Infrastructure and Public Safety Committee",
+      "date": "2026-05-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-02-25T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Lewis, Patty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Lewis, Patty\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "7417S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1742.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=6457881",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "7417S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T17:59:20.780276Z"
+  }
+}

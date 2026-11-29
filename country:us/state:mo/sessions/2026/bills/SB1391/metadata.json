@@ -1,0 +1,141 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1391",
+  "title": "SB 1391 - This act modifies provisions relating to the appointment of counsel for postconviction relief of sentences of death. Current law provides that when a motion to set aside a sentence of death is filed, the court shall find on the record whether the movant is indigent and if so, the court shall appoint two counsel. This act instead provides that when a circuit court imposes a judgment and sentence of death, the circuit court shall find on the record whether the defendant is indigent. If finding so, the court shall appoint two counsel for the preparation and litigation of a defendant's motion under Rules of the Supreme Court of Missouri. Furthermore, if the court finds that the defendant is not indigent, the court may enter an order denying the appointment of counsel.\r\n\r\n\tAdditionally, this act adds three years of litigation experience in the field of postconviction law and five years as a member of the Missouri Bar to the qualifications of one of the counsel. The court may also appoint other counsel whose background, knowledge, or experience would otherwise be proper representation of the defendant for postconviction relief. Finally, the state shall comply with any additional requirements of federal law and regulation relating to appointment of counsel for capital sentences and certification by the United States Attorney General.\r\n\r\n\tThis act is identical to SB 741 (2025), and to a provision contained in HCS/HB 2254 and is similar to HB 1169 (2025).\r\nTRISTAN BENSON, JR.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1391 - This act modifies provisions relating to the appointment of counsel for postconviction relief of sentences of death. Current law provides that when a motion to set aside a sentence of death is filed, the court shall find on the record whether the movant is indigent and if so, the court shall appoint two counsel. This act instead provides that when a circuit court imposes a judgment and sentence of death, the circuit court shall find on the record whether the defendant is indigent. If finding so, the court shall appoint two counsel for the preparation and litigation of a defendant's motion under Rules of the Supreme Court of Missouri. Furthermore, if the court finds that the defendant is not indigent, the court may enter an order denying the appointment of counsel.\r\n\r\n\tAdditionally, this act adds three years of litigation experience in the field of postconviction law and five years as a member of the Missouri Bar to the qualifications of one of the counsel. The court may also appoint other counsel whose background, knowledge, or experience would otherwise be proper representation of the defendant for postconviction relief. Finally, the state shall comply with any additional requirements of federal law and regulation relating to appointment of counsel for capital sentences and certification by the United States Attorney General.\r\n\r\n\tThis act is identical to SB 741 (2025), and to a provision contained in HCS/HB 2254 and is similar to HB 1169 (2025).\r\nTRISTAN BENSON, JR."
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to the appointment of counsel for postconviction relief of sentences of death"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1391"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-04-15T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-04-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Hearing Cancelled S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-04-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Judiciary and Civil and Criminal Jurisprudence Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Schroer, Nick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Schroer, Nick\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5762S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1391.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=556",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5762S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T17:32:41.679306Z"
+  }
+}

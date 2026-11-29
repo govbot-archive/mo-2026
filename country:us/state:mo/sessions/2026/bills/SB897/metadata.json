@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 897",
+  "title": "SB 897 - This act provides that health care providers shall not be required to obtain prior authorization for a health care service unless the health carrier or utilization review entity determines that in the most recent evaluation period, as defined in the act, less than 90% of the prior authorization requests submitted by that provider for that health care service were approved or would have been approved.\r\n\r\n\tAdditionally, health care providers shall not be required to obtain prior authorization for any health care services unless the health carrier or utilization review entity has approved or would have approved less than 90% of all prior authorization requests submitted by that provider for health care services.\r\n\r\n\tHealth carriers and utilization review entities shall notify providers within 25 days after a determination is made under the act, shall include in the notification certain information used in making the determination, shall establish an appeals process for the providers, and shall maintain an online prior authorization portal as described in the act.\r\n\r\n\tNo health carrier or utilization review entity shall deny or reduce payment to a health care provider for a health care service for which the provider has prior authorization, except as described in the act.\r\n\r\n\tThis act shall not apply to MO HealthNet services not provided through a managed care organization, or to providers who have not participated in a health benefit plan offered by the health carrier for at least one full evaluation period.\r\n\r\n\tThis act is identical to HB 1675 (2026), substantially similar to HB 618 (2025) and to provisions in HCS/SB 94 (2025), and is similar to SB 846 (2026), SB 841 (2026), HCS/HB 3010 (2026), SB 230 (2025), SB 983 (2024), HB 1976 (2024), SB 576 (2023), and HB 1045 (2023).\r\nTAYLOR MIDDLETON",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 897 - This act provides that health care providers shall not be required to obtain prior authorization for a health care service unless the health carrier or utilization review entity determines that in the most recent evaluation period, as defined in the act, less than 90% of the prior authorization requests submitted by that provider for that health care service were approved or would have been approved.\r\n\r\n\tAdditionally, health care providers shall not be required to obtain prior authorization for any health care services unless the health carrier or utilization review entity has approved or would have approved less than 90% of all prior authorization requests submitted by that provider for health care services.\r\n\r\n\tHealth carriers and utilization review entities shall notify providers within 25 days after a determination is made under the act, shall include in the notification certain information used in making the determination, shall establish an appeals process for the providers, and shall maintain an online prior authorization portal as described in the act.\r\n\r\n\tNo health carrier or utilization review entity shall deny or reduce payment to a health care provider for a health care service for which the provider has prior authorization, except as described in the act.\r\n\r\n\tThis act shall not apply to MO HealthNet services not provided through a managed care organization, or to providers who have not participated in a health benefit plan offered by the health carrier for at least one full evaluation period.\r\n\r\n\tThis act is identical to HB 1675 (2026), substantially similar to HB 618 (2025) and to provisions in HCS/SB 94 (2025), and is similar to SB 846 (2026), SB 841 (2026), HCS/HB 3010 (2026), SB 230 (2025), SB 983 (2024), HB 1976 (2024), SB 576 (2023), and HB 1045 (2023).\r\nTAYLOR MIDDLETON"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Enacts provisions relating to prior authorization of health care services"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb897"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Hearing Conducted S Insurance and Banking Committee",
+      "date": "2026-03-03T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Insurance and Banking Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:04Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Brown (26), Ben",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Brown (26), Ben\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4611S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB897.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=252",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4611S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:04Z",
+    "text_extraction_latest_update": "2026-07-21T22:50:33.973412Z"
+  }
+}

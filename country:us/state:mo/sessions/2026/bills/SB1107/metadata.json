@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1107",
+  "title": "SB 1107 - This act provides that no person shall receive compensation for advising or assisting, or referring to another person for such purposes, any individual with regard to any veterans benefits matter, as described in the act, unless such individual provides a written agreement containing the terms of the fees, provides certain disclosures, and complies with requirements under federal law. Additionally, no person shall advertise for such services without including a disclosure as specified in the act. Furthermore, no person shall receive compensation for any services rendered before the date on which a notice of disagreement is filed with the United States Department of Veterans Affairs and no person shall guarantee the receipt of specific veteran benefits. Any person who violates this act shall be guilty of a class A misdemeanor.\r\n\r\n\tThis act is identical to SB 300 (2025), SB 1405 (2024), is substantially similar to HB 399 (2025), and is similar to a provision in HB 80 (2025), SB 316 (2025), HB 1102 (2025), and in HCS/HB 1490 (2024).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1107 - This act provides that no person shall receive compensation for advising or assisting, or referring to another person for such purposes, any individual with regard to any veterans benefits matter, as described in the act, unless such individual provides a written agreement containing the terms of the fees, provides certain disclosures, and complies with requirements under federal law. Additionally, no person shall advertise for such services without including a disclosure as specified in the act. Furthermore, no person shall receive compensation for any services rendered before the date on which a notice of disagreement is filed with the United States Department of Veterans Affairs and no person shall guarantee the receipt of specific veteran benefits. Any person who violates this act shall be guilty of a class A misdemeanor.\r\n\r\n\tThis act is identical to SB 300 (2025), SB 1405 (2024), is substantially similar to HB 399 (2025), and is similar to a provision in HB 80 (2025), SB 316 (2025), HB 1102 (2025), and in HCS/HB 1490 (2024).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to compensation for assisting or advising in veteran benefits matters"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1107"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Hearing Conducted S Veterans and Military Affairs Committee",
+      "date": "2026-02-03T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Veterans and Military Affairs Committee",
+      "date": "2026-01-15T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Roberts, Steven",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Roberts, Steven\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5071S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1107.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=193",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5071S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T20:13:27.990774Z"
+  }
+}

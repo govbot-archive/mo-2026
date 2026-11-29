@@ -1,0 +1,119 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 859",
+  "title": "SB 859 - The act establishes the \"AI Non-Sentience and Responsibility Act\".\r\n\r\n\tThe act provides that an artificial intelligence (AI) system shall be declared a non-sentient entity and shall not be considered or recognized as a person, spouse or domestic partner, or designated, appointed, or serve as any officer, director, manager, or similar role within any company.\r\n\r\n\tAI systems shall not be recognized as legal entities capable of owning title to property, as described in the act. Any assets associated with the AI system shall be attributed to human individuals or organizations responsible for the AI's development, deployment, or operation.\r\n\r\n\tAny harm caused by an AI system shall be the responsibility of the owner or user of the AI system, as described in the act.\r\n\r\n\tOwners of AI systems shall maintain proper oversight and control measures over any AI system if its outputs or recommendations could reasonably be expected to impact human welfare, property, or public safety. Failure to provide such oversight may constitute negligence or another basis of liability. Any attempt to shift blame on an AI system shall be void.\r\n\r\n\tDevelopers, manufacturers, and owners of AI systems shall develop safety mechanisms to prevent harm to individuals or property, as described in the act. \r\n\r\n\tIf an AI system causes significant harm, courts may pierce the corporate veil to hold parent companies accountable for the harm, as described in the act. Liability protections under corporate law shall not be used to evade responsibility for direct harm caused by AI systems. Owners or developers of AI systems involved in severe incidents resulting in significant bodily harm, death, or property damage, shall notify the relevant authorities and comply with any subsequent investigations.\r\n\r\n\tThe provisions of the act shall apply to all AI systems developed, owned, deployed, or operated on or after August 28, 2026.\r\n\r\n\tThe act is substantially similar to SB 1474 (2026), similar to HCS/HBs 1746 & 1769 (2026), has a provision similar to a provision in SS#2/SCS/SB 1012 (2026).\r\nJULIA SHEVELEVA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 859 - The act establishes the \"AI Non-Sentience and Responsibility Act\".\r\n\r\n\tThe act provides that an artificial intelligence (AI) system shall be declared a non-sentient entity and shall not be considered or recognized as a person, spouse or domestic partner, or designated, appointed, or serve as any officer, director, manager, or similar role within any company.\r\n\r\n\tAI systems shall not be recognized as legal entities capable of owning title to property, as described in the act. Any assets associated with the AI system shall be attributed to human individuals or organizations responsible for the AI's development, deployment, or operation.\r\n\r\n\tAny harm caused by an AI system shall be the responsibility of the owner or user of the AI system, as described in the act.\r\n\r\n\tOwners of AI systems shall maintain proper oversight and control measures over any AI system if its outputs or recommendations could reasonably be expected to impact human welfare, property, or public safety. Failure to provide such oversight may constitute negligence or another basis of liability. Any attempt to shift blame on an AI system shall be void.\r\n\r\n\tDevelopers, manufacturers, and owners of AI systems shall develop safety mechanisms to prevent harm to individuals or property, as described in the act. \r\n\r\n\tIf an AI system causes significant harm, courts may pierce the corporate veil to hold parent companies accountable for the harm, as described in the act. Liability protections under corporate law shall not be used to evade responsibility for direct harm caused by AI systems. Owners or developers of AI systems involved in severe incidents resulting in significant bodily harm, death, or property damage, shall notify the relevant authorities and comply with any subsequent investigations.\r\n\r\n\tThe provisions of the act shall apply to all AI systems developed, owned, deployed, or operated on or after August 28, 2026.\r\n\r\n\tThe act is substantially similar to SB 1474 (2026), similar to HCS/HBs 1746 & 1769 (2026), has a provision similar to a provision in SS#2/SCS/SB 1012 (2026).\r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates provisions relating to artificial intelligence"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb859"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Hearing Conducted S General Laws Committee",
+      "date": "2026-03-04T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S General Laws Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Moon, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Moon, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "4600S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB859.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=378",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4600S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:01Z",
+    "text_extraction_latest_update": "2026-07-21T21:28:47.132859Z"
+  }
+}

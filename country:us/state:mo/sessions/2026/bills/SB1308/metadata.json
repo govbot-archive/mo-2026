@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1308",
+  "title": "SB 1308 - This act provides that the Executive Director of the Committee for Professional Counselors (\"Committee\"), rather than the Committee, shall issue a license to each person who files an application, pays the application fee, and provides satisfactory evidence regarding lack of criminal or disciplinary actions along with compliance with the law regarding licensure of professional counselors and the passage of an examination on professional counseling in this state. The Committee shall review and approve or deny all applications for which licenses were not authorized to be issued by the Executive Director. Additionally, this act provides that the Committee shall display the name, address, license number, and license status for each licensee of any license type on the Division of Professional Registration's (\"Division\") searchable listing of licensees. A license holder may request the redaction of his or her address from the listing and the Division shall redact such address unless the Committee or any other person has good cause to deny the redaction.\r\n\r\n\tThis act is similar to SB 441 (2025), SCS/SB 1284 (2024), a provision in SCS/HB 2280 (2024), and HB 2434 (2024).\r\nKATIE O'BRIEN",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1308 - This act provides that the Executive Director of the Committee for Professional Counselors (\"Committee\"), rather than the Committee, shall issue a license to each person who files an application, pays the application fee, and provides satisfactory evidence regarding lack of criminal or disciplinary actions along with compliance with the law regarding licensure of professional counselors and the passage of an examination on professional counseling in this state. The Committee shall review and approve or deny all applications for which licenses were not authorized to be issued by the Executive Director. Additionally, this act provides that the Committee shall display the name, address, license number, and license status for each licensee of any license type on the Division of Professional Registration's (\"Division\") searchable listing of licensees. A license holder may request the redaction of his or her address from the listing and the Division shall redact such address unless the Committee or any other person has good cause to deny the redaction.\r\n\r\n\tThis act is similar to SB 441 (2025), SCS/SB 1284 (2024), a provision in SCS/HB 2280 (2024), and HB 2434 (2024).\r\nKATIE O'BRIEN"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions relating to professional counselors"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1308"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Emerging Issues and Professional Registration Committee",
+      "date": "2026-01-27T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Trent, Curtis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Trent, Curtis\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5001S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1308.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=154",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5001S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T18:51:43.751899Z"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 1516",
+  "title": "SB 1516 - The act provides that when an owner of real estate desires to construct, maintain, or repair a division fence that encloses a field, animals, or livestock, the owner, or a contractor hired by the owner, may enter onto the adjoining property up to 10 feet to construct, maintain, or repair the fence.\r\n\r\n\tThe owner or contractor is not guilty of trespass for entering onto the adjoining property during the construction, maintenance, or repair of the fence provided that the owner or contractor does not enter onto the adjoining property beyond the 10 feet distance. The owner or contractor's liability for damages from the entry onto the adjoining property is described in the act. These provisions shall not apply when the adjoining property is owned or operated by certain entities described in the act. The act does not permit the owner or contractor to enter into a building on the adjoining property.\r\n\r\n\tThe act is substantially similar to provisions in HCS/HB 642 (2025), provisions in SCS/HCS/HB 1116 (2025), and similar to HCS/HB 2297 (2026).\r\nJULIA SHEVELEVA",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SB 1516 - The act provides that when an owner of real estate desires to construct, maintain, or repair a division fence that encloses a field, animals, or livestock, the owner, or a contractor hired by the owner, may enter onto the adjoining property up to 10 feet to construct, maintain, or repair the fence.\r\n\r\n\tThe owner or contractor is not guilty of trespass for entering onto the adjoining property during the construction, maintenance, or repair of the fence provided that the owner or contractor does not enter onto the adjoining property beyond the 10 feet distance. The owner or contractor's liability for damages from the entry onto the adjoining property is described in the act. These provisions shall not apply when the adjoining property is owned or operated by certain entities described in the act. The act does not permit the owner or contractor to enter into a building on the adjoining property.\r\n\r\n\tThe act is substantially similar to provisions in HCS/HB 642 (2025), provisions in SCS/HCS/HB 1116 (2025), and similar to HCS/HB 2297 (2026).\r\nJULIA SHEVELEVA"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Creates provisions relating to fences and enclosures"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb1516"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Voted Do Pass S Agriculture, Food Production and Outdoor Resources Committee",
+      "date": "2026-04-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Agriculture, Food Production and Outdoor Resources Committee",
+      "date": "2026-04-02T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Agriculture, Food Production and Outdoor Resources Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:00Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gregory (21), Kurtis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Gregory (21), Kurtis\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "6216S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB1516.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=103418",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "6216S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:00Z",
+    "text_extraction_latest_update": "2026-07-21T20:10:40.444287Z"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SJR 99",
+  "title": "SJR 99 - This proposed constitutional amendment, if approved by the voters, modifies the powers of the General Assembly.\r\n\r\nThe amendment states that any citizen shall have standing to bring an action alleging a violation of any constitutional limitation on the General Assembly and shall be awarded appropriate attorney's fees.\r\n\r\nThe original purpose and subject of a bill shall be established by the bill's earliest title and contents at the time the bill is introduced.  No substantive change to a bill's earliest title shall be permitted.  \r\n\r\nThe amendment requires every bill be referred to a committee within 14 calendar days of introduction.  A majority of the members, rather than one-third, shall have the power to relieve a committee of a bill where it shall be considered by the body within two legislative days.  \r\n\r\nAfter any bill has been placed on a legislative calendar, a majority of the members of the body shall, by petition, have the power to order it to be considered by the whole body within the time frame specified in the petition.\r\n\r\nFinally, the amendment modifies current limitations on legislative power by adding language that the limitations apply whether or not there is a public benefit or purpose.\r\n\r\nThis amendment is identical to SJR 38 (2025), SJR 80 (2024) and SJR 32 (2023).\r\nJIM ERTLE",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SJR 99 - This proposed constitutional amendment, if approved by the voters, modifies the powers of the General Assembly.\r\n\r\nThe amendment states that any citizen shall have standing to bring an action alleging a violation of any constitutional limitation on the General Assembly and shall be awarded appropriate attorney's fees.\r\n\r\nThe original purpose and subject of a bill shall be established by the bill's earliest title and contents at the time the bill is introduced.  No substantive change to a bill's earliest title shall be permitted.  \r\n\r\nThe amendment requires every bill be referred to a committee within 14 calendar days of introduction.  A majority of the members, rather than one-third, shall have the power to relieve a committee of a bill where it shall be considered by the body within two legislative days.  \r\n\r\nAfter any bill has been placed on a legislative calendar, a majority of the members of the body shall, by petition, have the power to order it to be considered by the whole body within the time frame specified in the petition.\r\n\r\nFinally, the amendment modifies current limitations on legislative power by adding language that the limitations apply whether or not there is a public benefit or purpose.\r\n\r\nThis amendment is identical to SJR 38 (2025), SJR 80 (2024) and SJR 32 (2023).\r\nJIM ERTLE"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies provisions of the Constitution relating to powers of the General Assembly"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sjr99"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Second Read and Referred S Rules, Joint Rules, Resolutions and Ethics Committee",
+      "date": "2026-02-05T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Moon, Mike",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Moon, Mike\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "5698S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SJR99.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=413",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "5698S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T18:36:21.185205Z"
+  }
+}

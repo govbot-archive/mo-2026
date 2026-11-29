@@ -1,0 +1,142 @@
+{
+  "legislative_session": "2026",
+  "identifier": "SB 871",
+  "title": "SCS/SB 871 - This act modifies the \"Pregnancy-Associated Mortality Review Board\" within the Department of Health and Senior Services.  Under this act, board membership shall include at least one member from each congressional district and membership shall be demographically diverse, including by race, ethnicity, sex, age, and rural and urban populations.  Board members are increased from no more than 18 members to no more than 22 members.\r\n\r\n\tAdditionally, the board shall, in its study and review of maternal deaths, consider the level and timing of prenatal and postnatal care, the presence or absence of maternity care deserts, approaches taken in this state and other states to reduce or eliminate racial inequities in maternal deaths, and the adequacy of data collected by the board.  Data reported by the board shall be disaggregated by race, ethnicity, language, nationality, age, zip code, and level and timing of prenatal and postnatal care.\r\n\r\n\tThis act is substantially similar to SB 39 (2025), SCS/SBs 1357 & 888 (2024), and SCS/SBs 579 & 595 (2023).\r\nSARAH HASKINS",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "abstract",
+      "abstract": "SCS/SB 871 - This act modifies the \"Pregnancy-Associated Mortality Review Board\" within the Department of Health and Senior Services.  Under this act, board membership shall include at least one member from each congressional district and membership shall be demographically diverse, including by race, ethnicity, sex, age, and rural and urban populations.  Board members are increased from no more than 18 members to no more than 22 members.\r\n\r\n\tAdditionally, the board shall, in its study and review of maternal deaths, consider the level and timing of prenatal and postnatal care, the presence or absence of maternity care deserts, approaches taken in this state and other states to reduce or eliminate racial inequities in maternal deaths, and the adequacy of data collected by the board.  Data reported by the board shall be disaggregated by race, ethnicity, language, nationality, age, zip code, and level and timing of prenatal and postnatal care.\r\n\r\n\tThis act is substantially similar to SB 39 (2025), SCS/SBs 1357 & 888 (2024), and SCS/SBs 579 & 595 (2023).\r\nSARAH HASKINS"
+    }
+  ],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "Modifies the Pregnancy-Associated Mortality Review Board"
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-mo-2026-sb871"
+    }
+  ],
+  "actions": [
+    {
+      "description": "SCS Voted Do Pass S Progress and Development Committee (4285S.02C)",
+      "date": "2026-02-03T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Hearing Conducted S Progress and Development Committee",
+      "date": "2026-01-13T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Second Read and Referred S Progress and Development Committee",
+      "date": "2026-01-08T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "S First Read",
+      "date": "2026-01-07T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    },
+    {
+      "description": "Prefiled",
+      "date": "2025-12-01T06:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T17:31:02Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Washington, Barbara",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"\\r\\n                                            Washington, Barbara\\r\\n                                \"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Senate Committee Substitute - Committee Version",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/SCSfromResearch/SB871.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "4285S.01I - Introduced",
+      "links": [
+        {
+          "url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB871.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=632",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "MO_BILL_LR": "4285S.01I"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:mo/government",
+    "name": "Missouri",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:mo"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T17:31:02Z",
+    "text_extraction_latest_update": "2026-07-21T21:23:14.506257Z"
+  }
+}
